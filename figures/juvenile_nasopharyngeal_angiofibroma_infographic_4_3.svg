@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1080" viewBox="0 0 1440 1080">
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#b84b55"/></marker></defs>
+<rect width="1440" height="1080" fill="#f5f8fc"/><rect width="1440" height="112" fill="#163a5f"/>
+<text x="64" y="74" fill="#fff" font-family="Arial,sans-serif" font-size="43" font-weight="700">Juvenile nasopharyngeal angiofibroma</text>
+<text x="64" y="154" fill="#475569" font-family="Arial,sans-serif" font-size="25">A vascular tumor can expand from the back of the nasal cavity</text>
+
+<path d="M250 260 C380 180 630 205 720 350 C780 445 735 600 620 680 L340 680 C270 620 225 500 250 260 Z" fill="#f3d5ce" stroke="#a96671" stroke-width="6"/>
+<path d="M270 435 C360 405 450 400 590 420 L650 455 L610 485 L430 475 L330 510 Z" fill="#d9edf4" stroke="#648da1" stroke-width="4"/>
+<path d="M530 425 C575 380 630 385 665 420 C700 455 690 505 650 530 C620 550 580 520 568 490 Z" fill="#b84b55" stroke="#7d2537" stroke-width="5"/>
+<path d="M650 430 C710 395 745 350 750 300 M650 505 C705 550 730 600 730 630" fill="none" stroke="#b84b55" stroke-width="9" stroke-dasharray="15 10"/>
+<text x="90" y="370" font-size="23" fill="#334155" font-weight="700">Nasal cavity</text><path d="M210 375 L335 440" stroke="#334155" stroke-width="3"/>
+<text x="430" y="590" font-size="23" fill="#76313b" font-weight="700">Origin near sphenopalatine foramen</text>
+<rect x="890" y="260" width="420" height="170" rx="22" fill="#fff3f2" stroke="#ecc0bf" stroke-width="3"/><text x="930" y="315" font-size="27" fill="#76313b" font-weight="700">Highly vascular</text><text x="930" y="365" font-size="22" fill="#334155">Manipulation can cause major bleeding</text>
+<rect x="890" y="500" width="420" height="170" rx="22" fill="#eef7fb" stroke="#b9d6e4" stroke-width="3"/><text x="930" y="555" font-size="27" fill="#244e67" font-weight="700">Local extension</text><text x="930" y="605" font-size="22" fill="#334155">May expand into sinuses or skull base</text>
+
+<rect x="60" y="930" width="1320" height="92" rx="18" fill="#fff6df" stroke="#e8cc80" stroke-width="2"/>
+<text x="92" y="970" fill="#674c11" font-family="Arial,sans-serif" font-size="22" font-weight="700">Shows the usual region of origin and possible local extension of a juvenile nasopharyngeal angiofibroma.</text>
+</svg>

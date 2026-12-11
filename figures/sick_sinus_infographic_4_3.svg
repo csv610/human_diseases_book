@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1080" viewBox="0 0 1440 1080"><rect width="1440" height="1080" fill="#f5f7fb"/><rect width="1440" height="18" fill="#147d80"/>
+<text x="72" y="112" font-family="Arial" font-size="55" font-weight="700" fill="#15334b">Sick sinus syndrome</text>
+<text x="74" y="164" font-family="Arial" font-size="25" fill="#526777">The heart’s natural pacemaker may fire too slowly or irregularly.</text>
+<rect x="70" y="220" width="416" height="710" rx="24" fill="#fff" stroke="#d9e2eb" stroke-width="3"/><rect x="70" y="220" width="416" height="115" rx="24" fill="#e1f1f0"/><circle cx="124" cy="277" r="29" fill="#147d80"/><text x="124" y="288" text-anchor="middle" font-family="Arial" font-size="30" font-weight="700" fill="#fff">1</text>
+<text x="170" y="288" font-family="Arial" font-size="24" font-weight="700" fill="#15334b">SA NODE</text>
+<path d="M 278.0 548 C 186.0 495 220.0 439 256.0 460 C 292.0 413 352.0 455 278.0 548" fill="#f2b0a7" stroke="#b65355" stroke-width="7"/>
+<path d="M 234.0 488 L 261.0 488 L 272.0 463 L 287.0 512 L 299.0 488 L 323.0 488" fill="none" stroke="#147d80" stroke-width="7"/>
+<text x="104" y="635" font-family="Arial" font-size="24" fill="#263e50">The sinoatrial node starts the</text>
+<text x="104" y="671" font-family="Arial" font-size="24" fill="#263e50">electrical impulse that</text>
+<text x="104" y="707" font-family="Arial" font-size="24" fill="#263e50">normally sets heart rhythm.</text>
+<rect x="510" y="220" width="416" height="710" rx="24" fill="#fff" stroke="#d9e2eb" stroke-width="3"/><rect x="510" y="220" width="416" height="115" rx="24" fill="#e1f1f0"/><circle cx="564" cy="277" r="29" fill="#147d80"/><text x="564" y="288" text-anchor="middle" font-family="Arial" font-size="30" font-weight="700" fill="#fff">2</text>
+<text x="610" y="288" font-family="Arial" font-size="24" font-weight="700" fill="#15334b">PACEMAKER DYSFUNCTION</text>
+<path d="M 718.0 548 C 626.0 495 660.0 439 696.0 460 C 732.0 413 792.0 455 718.0 548" fill="#f2b0a7" stroke="#b65355" stroke-width="7"/>
+<path d="M 674.0 488 L 701.0 488 L 712.0 463 L 727.0 512 L 739.0 488 L 763.0 488" fill="none" stroke="#147d80" stroke-width="7"/>
+<text x="544" y="635" font-family="Arial" font-size="24" fill="#263e50">The node may fire too slowly,</text>
+<text x="544" y="671" font-family="Arial" font-size="24" fill="#263e50">pause, or alternate between</text>
+<text x="544" y="707" font-family="Arial" font-size="24" fill="#263e50">slow and fast rhythms.</text>
+<rect x="950" y="220" width="416" height="710" rx="24" fill="#fff" stroke="#d9e2eb" stroke-width="3"/><rect x="950" y="220" width="416" height="115" rx="24" fill="#e1f1f0"/><circle cx="1004" cy="277" r="29" fill="#147d80"/><text x="1004" y="288" text-anchor="middle" font-family="Arial" font-size="30" font-weight="700" fill="#fff">3</text>
+<text x="1050" y="288" font-family="Arial" font-size="24" font-weight="700" fill="#15334b">RHYTHM EFFECT</text>
+<path d="M 1158.0 548 C 1066.0 495 1100.0 439 1136.0 460 C 1172.0 413 1232.0 455 1158.0 548" fill="#f2b0a7" stroke="#b65355" stroke-width="7"/>
+<path d="M 1114.0 488 L 1141.0 488 L 1152.0 463 L 1167.0 512 L 1179.0 488 L 1203.0 488" fill="none" stroke="#147d80" stroke-width="7"/>
+<text x="984" y="635" font-family="Arial" font-size="24" fill="#263e50">Dizziness, fatigue, or fainting</text>
+<text x="984" y="671" font-family="Arial" font-size="24" fill="#263e50">can occur, though some people</text>
+<text x="984" y="707" font-family="Arial" font-size="24" fill="#263e50">have few symptoms.</text>
+<text x="72" y="1008" font-family="Arial" font-size="20" fill="#667987">Schematic educational illustration · Individual presentations and clinical decisions vary</text></svg>

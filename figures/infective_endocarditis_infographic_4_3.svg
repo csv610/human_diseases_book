@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1080" viewBox="0 0 1440 1080">
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#b84b55"/></marker></defs>
+<rect width="1440" height="1080" fill="#f5f8fc"/><rect width="1440" height="112" fill="#163a5f"/>
+<text x="64" y="74" fill="#fff" font-family="Arial,sans-serif" font-size="43" font-weight="700">Infective endocarditis</text>
+<text x="64" y="154" fill="#475569" font-family="Arial,sans-serif" font-size="25">Valve infection can damage the heart and send emboli</text>
+
+<rect x="70" y="190" width="770" height="610" rx="28" fill="#fff" stroke="#d6e0eb" stroke-width="3"/>
+<path d="M450 300 C350 215 190 335 245 495 C280 590 405 660 455 710 C510 650 645 575 680 480 C740 325 560 220 450 300 Z" fill="#e58e87" stroke="#8f3f53" stroke-width="7"/>
+<path d="M455 305 L455 655 M286 425 C345 420 380 470 455 495 M455 495 C530 465 585 425 650 430" fill="none" stroke="#fff3f2" stroke-width="15"/>
+<path d="M455 460 C425 475 423 520 454 537 C486 520 486 475 455 460 Z" fill="#f1c65b" stroke="#935e24" stroke-width="5"/>
+<circle cx="445" cy="480" r="11" fill="#b84b55"/><circle cx="464" cy="493" r="10" fill="#b84b55"/><circle cx="450" cy="510" r="9" fill="#b84b55"/>
+<text x="118" y="290" font-size="24" fill="#334155" font-weight="700">Heart valve</text><path d="M260 300 L410 454" stroke="#334155" stroke-width="3"/>
+<text x="520" y="570" font-size="23" fill="#76313b" font-weight="700">Vegetation</text><path d="M515 552 L475 520" stroke="#76313b" stroke-width="3"/>
+<rect x="900" y="255" width="400" height="170" rx="22" fill="#eef7fb" stroke="#b9d6e4" stroke-width="3"/><text x="940" y="310" font-size="28" fill="#244e67" font-weight="700">Valve injury</text><text x="940" y="360" font-size="23" fill="#334155">May impair valve function</text>
+<rect x="900" y="505" width="400" height="190" rx="22" fill="#fff3f2" stroke="#ecc0bf" stroke-width="3"/><text x="940" y="560" font-size="28" fill="#76313b" font-weight="700">Embolic spread</text><text x="940" y="610" font-size="23" fill="#334155">Fragments may travel to the</text><text x="940" y="645" font-size="23" fill="#334155">brain or other organs</text>
+<path d="M690 480 C780 440 820 390 890 365" fill="none" stroke="#b84b55" stroke-width="5" marker-end="url(#arrow)"/>
+
+<rect x="60" y="930" width="1320" height="92" rx="18" fill="#fff6df" stroke="#e8cc80" stroke-width="2"/>
+<text x="92" y="970" fill="#674c11" font-family="Arial,sans-serif" font-size="22" font-weight="700">Shows a valve vegetation, possible valve damage, and embolic spread to distant organs.</text>
+</svg>

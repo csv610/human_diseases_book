@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1080" viewBox="0 0 1440 1080">
+<rect width="1440" height="1080" fill="#f5f8fc"/><rect width="1440" height="112" fill="#163a5f"/>
+<text x="64" y="74" fill="#fff" font-family="Arial,sans-serif" font-size="43" font-weight="700">Intraductal papilloma</text>
+<text x="64" y="154" fill="#475569" font-family="Arial,sans-serif" font-size="25">A usually benign papillary growth forms inside a breast milk duct</text>
+<path d="M160 450 C300 320 500 315 650 430 C710 475 760 500 840 500" fill="none" stroke="#d78c8e" stroke-width="110" stroke-linecap="round"/>
+<path d="M160 450 C300 320 500 315 650 430 C710 475 760 500 840 500" fill="none" stroke="#fff5f3" stroke-width="58" stroke-linecap="round"/>
+<path d="M850 435 C930 455 985 500 1040 500 C1115 500 1150 450 1220 415" fill="none" stroke="#d78c8e" stroke-width="100" stroke-linecap="round"/><path d="M850 435 C930 455 985 500 1040 500 C1115 500 1150 450 1220 415" fill="none" stroke="#fff5f3" stroke-width="52" stroke-linecap="round"/>
+<path d="M970 475 C945 435 965 390 1000 385 C1035 390 1055 435 1030 475 Z" fill="#b84b55" stroke="#7d2537" stroke-width="5"/>
+<path d="M1010 382 L1080 300 H1270" fill="none" stroke="#7d2537" stroke-width="4"/><text x="1065" y="275" font-size="25" fill="#76313b" font-weight="700">Papillary growth in duct</text>
+<circle cx="140" cy="450" r="72" fill="#f1c8ba" stroke="#a86671" stroke-width="5"/><circle cx="140" cy="450" r="24" fill="#e4a68f"/><text x="80" y="575" font-size="22" fill="#334155">Nipple</text>
+<rect x="145" y="680" width="520" height="135" rx="20" fill="#eef7fb" stroke="#b9d6e4" stroke-width="3"/><text x="185" y="735" font-size="27" fill="#244e67" font-weight="700">Solitary papilloma</text><text x="185" y="780" font-size="22" fill="#334155">Often central, near the nipple</text>
+<rect x="760" y="680" width="520" height="135" rx="20" fill="#f5f3ff" stroke="#d5cdf5" stroke-width="3"/><text x="800" y="735" font-size="27" fill="#51438d" font-weight="700">Multiple papillomas</text><text x="800" y="780" font-size="22" fill="#334155">May occur farther from the nipple</text>
+
+<rect x="60" y="930" width="1320" height="92" rx="18" fill="#fff6df" stroke="#e8cc80" stroke-width="2"/>
+<text x="92" y="970" fill="#674c11" font-family="Arial,sans-serif" font-size="22" font-weight="700">A papillary growth can cause nipple discharge; imaging and pathology determine whether atypia is present.</text></svg>

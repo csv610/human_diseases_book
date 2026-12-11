@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1080" viewBox="0 0 1440 1080"><rect width="1440" height="1080" fill="#f5f7fb"/><rect width="1440" height="18" fill="#147d80"/>
+<text x="72" y="112" font-family="Arial" font-size="55" font-weight="700" fill="#15334b">Silicosis</text>
+<text x="74" y="164" font-family="Arial" font-size="25" fill="#526777">Inhaled crystalline silica can cause lung inflammation and scarring.</text>
+<rect x="70" y="220" width="416" height="710" rx="24" fill="#fff" stroke="#d9e2eb" stroke-width="3"/><rect x="70" y="220" width="416" height="115" rx="24" fill="#e1f1f0"/><circle cx="124" cy="277" r="29" fill="#147d80"/><text x="124" y="288" text-anchor="middle" font-family="Arial" font-size="30" font-weight="700" fill="#fff">1</text>
+<text x="170" y="288" font-family="Arial" font-size="24" font-weight="700" fill="#15334b">DUST INHALED</text>
+<path d="M 278.0 470 C 228.0 390 186.0 444 210.0 510 L 278.0 563 L 346.0 510 C 370.0 444 328.0 390 278.0 470" fill="#e1f1f0" stroke="#147d80" stroke-width="8"/>
+<circle cx="263.0" cy="458" r="7" fill="#d85f4a"/><circle cx="295.0" cy="480" r="7" fill="#d85f4a"/>
+<text x="104" y="635" font-family="Arial" font-size="24" fill="#263e50">Fine silica particles can reach</text>
+<text x="104" y="671" font-family="Arial" font-size="24" fill="#263e50">the small airways and air sacs</text>
+<text x="104" y="707" font-family="Arial" font-size="24" fill="#263e50">during certain work exposures.</text>
+<rect x="510" y="220" width="416" height="710" rx="24" fill="#fff" stroke="#d9e2eb" stroke-width="3"/><rect x="510" y="220" width="416" height="115" rx="24" fill="#e1f1f0"/><circle cx="564" cy="277" r="29" fill="#147d80"/><text x="564" y="288" text-anchor="middle" font-family="Arial" font-size="30" font-weight="700" fill="#fff">2</text>
+<text x="610" y="288" font-family="Arial" font-size="24" font-weight="700" fill="#15334b">CELL RESPONSE</text>
+<path d="M 718.0 470 C 668.0 390 626.0 444 650.0 510 L 718.0 563 L 786.0 510 C 810.0 444 768.0 390 718.0 470" fill="#e1f1f0" stroke="#147d80" stroke-width="8"/>
+<circle cx="703.0" cy="458" r="7" fill="#d85f4a"/><circle cx="735.0" cy="480" r="7" fill="#d85f4a"/>
+<text x="544" y="635" font-family="Arial" font-size="24" fill="#263e50">Immune cells take up particles</text>
+<text x="544" y="671" font-family="Arial" font-size="24" fill="#263e50">and release signals that</text>
+<text x="544" y="707" font-family="Arial" font-size="24" fill="#263e50">promote inflammation.</text>
+<rect x="950" y="220" width="416" height="710" rx="24" fill="#fff" stroke="#d9e2eb" stroke-width="3"/><rect x="950" y="220" width="416" height="115" rx="24" fill="#e1f1f0"/><circle cx="1004" cy="277" r="29" fill="#147d80"/><text x="1004" y="288" text-anchor="middle" font-family="Arial" font-size="30" font-weight="700" fill="#fff">3</text>
+<text x="1050" y="288" font-family="Arial" font-size="24" font-weight="700" fill="#15334b">FIBROSIS</text>
+<path d="M 1158.0 470 C 1108.0 390 1066.0 444 1090.0 510 L 1158.0 563 L 1226.0 510 C 1250.0 444 1208.0 390 1158.0 470" fill="#e1f1f0" stroke="#147d80" stroke-width="8"/>
+<circle cx="1143.0" cy="458" r="7" fill="#d85f4a"/><circle cx="1175.0" cy="480" r="7" fill="#d85f4a"/>
+<text x="984" y="635" font-family="Arial" font-size="24" fill="#263e50">Repeated exposure can lead to</text>
+<text x="984" y="671" font-family="Arial" font-size="24" fill="#263e50">lung nodules and scarring that</text>
+<text x="984" y="707" font-family="Arial" font-size="24" fill="#263e50">restrict breathing.</text>
+<text x="72" y="1008" font-family="Arial" font-size="20" fill="#667987">Schematic educational illustration · Individual presentations and clinical decisions vary</text></svg>

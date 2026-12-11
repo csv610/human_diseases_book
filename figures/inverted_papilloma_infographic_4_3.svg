@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1080" viewBox="0 0 1440 1080">
+<rect width="1440" height="1080" fill="#f5f8fc"/><rect width="1440" height="112" fill="#163a5f"/>
+<text x="64" y="74" fill="#fff" font-family="Arial,sans-serif" font-size="43" font-weight="700">Sinonasal inverted papilloma</text>
+<text x="64" y="154" fill="#475569" font-family="Arial,sans-serif" font-size="25">The epithelium grows inward into the tissue beneath the nasal lining</text>
+<rect x="80" y="230" width="770" height="570" rx="28" fill="#fff" stroke="#d6e0eb" stroke-width="3"/>
+<path d="M140 410 C300 390 420 420 560 395 C675 375 755 395 800 420" fill="none" stroke="#7da8b8" stroke-width="12"/>
+<path d="M140 420 C300 400 420 430 560 405 C675 385 755 405 800 430 L800 735 L140 735 Z" fill="#f1d8ce" stroke="#bd8e83" stroke-width="3"/>
+<path d="M405 405 C405 455 425 470 450 500 C472 530 465 565 445 590 C425 620 430 650 465 685 C500 650 505 620 485 590 C465 565 458 530 480 500 C505 468 525 450 525 400" fill="#b84b55" stroke="#7d2537" stroke-width="6"/>
+<path d="M430 430 C440 480 460 490 475 520 C490 548 478 580 458 600 C445 622 450 650 465 670" fill="none" stroke="#fff3f2" stroke-width="9"/>
+<text x="165" y="330" font-size="25" fill="#315e78" font-weight="700">Nasal lining</text><path d="M300 340 L330 405" stroke="#315e78" stroke-width="3"/>
+<text x="475" y="725" font-size="24" fill="#76313b" font-weight="700">Inward epithelial growth</text>
+<rect x="900" y="270" width="400" height="175" rx="22" fill="#eef7fb" stroke="#b9d6e4" stroke-width="3"/><text x="940" y="325" font-size="27" fill="#244e67" font-weight="700">Usually benign</text><text x="940" y="375" font-size="22" fill="#334155">Can grow locally and recur</text>
+<rect x="900" y="510" width="400" height="185" rx="22" fill="#fff3f2" stroke="#ecc0bf" stroke-width="3"/><text x="940" y="565" font-size="27" fill="#76313b" font-weight="700">Clinical importance</text><text x="940" y="615" font-size="22" fill="#334155">May be locally destructive;</text><text x="940" y="650" font-size="22" fill="#334155">rarely associated with carcinoma</text>
+
+<rect x="60" y="930" width="1320" height="92" rx="18" fill="#fff6df" stroke="#e8cc80" stroke-width="2"/>
+<text x="92" y="970" fill="#674c11" font-family="Arial,sans-serif" font-size="22" font-weight="700">Schematic tissue growth pattern only; recurrence and malignant change are not inevitable.</text></svg>

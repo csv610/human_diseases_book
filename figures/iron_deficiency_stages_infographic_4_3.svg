@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1080" viewBox="0 0 1440 1080">
+<rect width="1440" height="1080" fill="#f5f8fc"/><rect width="1440" height="112" fill="#163a5f"/>
+<text x="64" y="74" fill="#fff" font-family="Arial,sans-serif" font-size="43" font-weight="700">Iron deficiency and iron-deficiency anemia</text>
+<text x="64" y="154" fill="#475569" font-family="Arial,sans-serif" font-size="25">Iron deficiency can occur before hemoglobin becomes low</text><defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#b84b55"/></marker></defs>
+<rect x="70" y="230" width="390" height="500" rx="28" fill="#eef7fb" stroke="#b9d6e4" stroke-width="3"/><rect x="525" y="230" width="390" height="500" rx="28" fill="#fff6df" stroke="#e8cc80" stroke-width="3"/><rect x="980" y="230" width="390" height="500" rx="28" fill="#fff3f2" stroke="#ecc0bf" stroke-width="3"/>
+<circle cx="265" cy="400" r="90" fill="#f2bd62" stroke="#a36d23" stroke-width="6"/><text x="185" y="415" font-size="28" fill="#674c11" font-weight="700">Iron stores fall</text>
+<path d="M465 480 H510" stroke="#b84b55" stroke-width="8" marker-end="url(#arrow)"/>
+<circle cx="720" cy="400" r="90" fill="#e7a88e" stroke="#9d5e56" stroke-width="6"/><text x="624" y="415" font-size="26" fill="#76313b" font-weight="700">Iron-limited</text><text x="651" y="450" font-size="26" fill="#76313b" font-weight="700">red-cell production</text>
+<path d="M920 480 H965" stroke="#b84b55" stroke-width="8" marker-end="url(#arrow)"/>
+<circle cx="1175" cy="400" r="90" fill="#c76d73" stroke="#7d2537" stroke-width="6"/><text x="1101" y="415" font-size="26" fill="#fff" font-weight="700">Hemoglobin</text><text x="1139" y="450" font-size="26" fill="#fff" font-weight="700">falls</text>
+<text x="125" y="600" font-size="24" fill="#334155">Low iron stores</text><text x="580" y="600" font-size="24" fill="#334155">Iron deficiency may exist</text><text x="594" y="638" font-size="24" fill="#334155">without anemia</text><text x="1050" y="600" font-size="24" fill="#334155">Iron-deficiency anemia</text>
+
+<rect x="60" y="930" width="1320" height="92" rx="18" fill="#fff6df" stroke="#e8cc80" stroke-width="2"/>
+<text x="92" y="970" fill="#674c11" font-family="Arial,sans-serif" font-size="22" font-weight="700">A simplified progression: iron depletion can precede anemia; timing and lab patterns vary.</text></svg>

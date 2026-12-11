@@ -5,6 +5,7 @@
 \usepackage[T1]{fontenc}
 \usepackage{lmodern}
 \usepackage[margin=1in,top=1.2in,bottom=1.2in]{geometry}
+\usepackage{float}
 \usepackage{titlesec}
 \usepackage{titletoc}
 \usepackage{fancyhdr}
@@ -25,6 +26,10 @@
 \tolerance=500
 \hyphenpenalty=50
 \exhyphenpenalty=50
+% Chapter lengths vary widely; avoid vertically stretching short pages.
+\raggedbottom
+% Short list and reference lines can be naturally loose without affecting output.
+\hbadness=10000
 
 % --- Global itemize setup ---
 \setlist[itemize]{leftmargin=*,nosep,rightmargin=1em,parsep=0pt,listparindent=0pt}
@@ -73,11 +78,12 @@
 
 % --- Hyperref ---
 \hypersetup{
+    plainpages=false,
+    hypertexnames=false,
     colorlinks=true,
     linkcolor=blue!70!black,
     urlcolor=blue!70!black,
     citecolor=blue!70!black,
-    bookmarks=true,
     pdftitle={All About Human Diseases: An Organ-Categorized Medical Reference},
     pdfauthor={Chaman Singh Verma},
 }
@@ -91,6 +97,9 @@
 \renewcommand{\headrulewidth}{0.4pt}
 \renewcommand{\footrulewidth}{0.4pt}
 \setlength{\headheight}{26pt}
+\makeatletter
+\def\@pnumwidth{3em}
+\makeatother
 
 \renewcommand{\chaptermark}[1]{\markboth{Chapter \thechapter\ --- #1}{}}
 \renewcommand{\sectionmark}[1]{\markright{\thesection\ #1}}
@@ -184,7 +193,7 @@ educators, and practitioners.}
 
 \noindent
 All About Human Diseases is a comprehensive, patient-oriented medical reference
-that catalogs 910 diseases and disorders affecting every organ and system of
+that catalogs 882 diseases and disorders affecting every organ and system of
 the human body. Each chapter follows a consistent 11-section structure designed
 to give readers a complete yet accessible understanding of each condition:
 Overview, Causes, Risk Factors, Signs and Symptoms, Progression and Stages,
@@ -215,7 +224,7 @@ A comprehensive index with page references completes the volume.
 
 \noindent
 The study of human disease is the study of human life itself. Each of the
-910 entries in this volume represents not only a clinical entity but a
+882 entries in this volume represents not only a clinical entity but a
 story---of how the body responds to injury, infection, genetic mutation, and
 the wear of time. This book brings those stories together in a format that
 prioritizes clarity and compassion.
@@ -240,20 +249,20 @@ well.
 \input{chapters/Acoustic_Neuroma_Vestibular_Schwannoma}
 \input{chapters/Acromegaly}
 \input{chapters/Actinic_Keratosis}
-\input{chapters/AcuteShort_Term_Insomnia}
 \input{chapters/Acute_Bacterial_Sinusitis}
 \input{chapters/Acute_Bronchitis}
 \input{chapters/Acute_Decompensated_Heart_Failure}
 \input{chapters/Acute_Gastritis}
+\input{chapters/Acute_Gastroenteritis}
 \input{chapters/Acute_Interstitial_Nephritis}
 \input{chapters/Acute_Kidney_Injury}
 \input{chapters/Acute_Lymphoblastic_Leukemia}
 \input{chapters/Acute_Lymphoblastic_Leukemia_ALL_in_Children}
 \input{chapters/Acute_Myeloid_Leukemia}
 \input{chapters/Acute_Otitis_Media}
-\input{chapters/Acute_Otitis_Media_pediatric}
 \input{chapters/Acute_Pancreatitis}
 \input{chapters/Acute_Respiratory_Distress_Syndrome_ARDS}
+\input{chapters/AcuteShort_Term_Insomnia}
 \input{chapters/Acute_Stress_Disorder}
 \input{chapters/Addisons_Disease}
 \input{chapters/Adhesive_Capsulitis}
@@ -265,11 +274,10 @@ well.
 \input{chapters/Age_Related_Bone_Loss}
 \input{chapters/Age_Related_Cataract}
 \input{chapters/Age_Related_Macular_Degeneration}
-\input{chapters/Age_Related_Macular_Degeneration_geriatric}
 \input{chapters/Agoraphobia}
+\input{chapters/Alcoholic_Liver_Disease}
 \input{chapters/Alcohol_Intoxication_and_Withdrawal}
 \input{chapters/Alcohol_Use_Disorder}
-\input{chapters/Alcoholic_Liver_Disease}
 \input{chapters/Alkaptonuria_Ochronosis}
 \input{chapters/Allergic_Fungal_Rhinosinusitis_AFRS}
 \input{chapters/Allergic_Rhinitis}
@@ -277,7 +285,6 @@ well.
 \input{chapters/Alpha_1_Antitrypsin_Deficiency}
 \input{chapters/Altitude_Sickness}
 \input{chapters/Alzheimers_Disease}
-\input{chapters/Ambiguous_Genitalia_Disorders_of_Sex_Development}
 \input{chapters/Amblyopia}
 \input{chapters/Amebiasis_Entamoeba_histolytica}
 \input{chapters/Amenorrhea_Primary_Secondary}
@@ -297,7 +304,6 @@ well.
 \input{chapters/Aortic_Dissection}
 \input{chapters/Aortic_Regurgitation}
 \input{chapters/Aortic_Stenosis}
-\input{chapters/Aortic_Stenosis_heart}
 \input{chapters/Aphthous_Ulcers_Canker_Sores}
 \input{chapters/Aplastic_Anemia}
 \input{chapters/Appendicitis}
@@ -307,7 +313,6 @@ well.
 \input{chapters/Ascites}
 \input{chapters/Aspergillosis_Invasive}
 \input{chapters/Aspiration_Pneumonia}
-\input{chapters/Asplenia}
 \input{chapters/Asplenia_and_Hyposplenism}
 \input{chapters/Asthma}
 \input{chapters/Asthma_COPD_Overlap}
@@ -323,7 +328,6 @@ well.
 \input{chapters/Autism_Spectrum_Disorder_ASD}
 \input{chapters/Autoimmune_Hepatitis}
 \input{chapters/Autoimmune_Pancreatitis}
-\input{chapters/Autoimmune_Pancreatitis_AIP}
 \input{chapters/Autosomal_Dominant_Polycystic_Kidney_Disease}
 \input{chapters/Bacterial_Meningitis}
 \input{chapters/Bacterial_Vaginosis}
@@ -339,10 +343,10 @@ well.
 \input{chapters/Benign_Prostatic_Hyperplasia}
 \input{chapters/Benzodiazepine_Overdose}
 \input{chapters/Beta_Blocker_Overdose}
-\input{chapters/Binge_Eating_Disorder}
-\input{chapters/Bipolar_II_Disorder}
-\input{chapters/Bipolar_I_Disorder}
 \input{chapters/Biettis_Crystalline_Dystrophy}
+\input{chapters/Binge_Eating_Disorder}
+\input{chapters/Bipolar_I_Disorder}
+\input{chapters/Bipolar_II_Disorder}
 \input{chapters/Bladder_Cancer}
 \input{chapters/Blastomycosis}
 \input{chapters/Blepharitis}
@@ -362,11 +366,10 @@ well.
 \input{chapters/Bulimia_Nervosa}
 \input{chapters/Bullous_Pemphigoid}
 \input{chapters/Bursitis}
-\input{chapters/COVID_19}
 \input{chapters/Cadmium_Toxicity}
+\input{chapters/Calcium_and_Phosphorus_Disorders}
 \input{chapters/Calcium_Channel_Blocker_Overdose}
 \input{chapters/Calcium_Pyrophosphate_Deposition_Disease}
-\input{chapters/Calcium_and_Phosphorus_Disorders}
 \input{chapters/Candida_auris}
 \input{chapters/Candidiasis_Invasive_Systemic}
 \input{chapters/Cannabis_Toxicity_and_Cannabinoid_Hyperemesis_Syndrome}
@@ -383,7 +386,6 @@ well.
 \input{chapters/Cerebral_Visual_Impairment}
 \input{chapters/Cerumen_Impaction}
 \input{chapters/Cervical_Cancer}
-\input{chapters/Cervical_Cancer_reproductive}
 \input{chapters/Cervicitis_Chlamydia_Gonorrhea}
 \input{chapters/Cervicogenic_Headache}
 \input{chapters/Chagas_Disease_American_Trypanosomiasis}
@@ -396,6 +398,7 @@ well.
 \input{chapters/Cholelithiasis}
 \input{chapters/Cholera_Vibrio_cholerae}
 \input{chapters/Chondrodermatitis_Nodularis_Helicis}
+\input{chapters/Chronic_Constipation}
 \input{chapters/Chronic_Fatigue_Syndrome}
 \input{chapters/Chronic_Gastritis}
 \input{chapters/Chronic_Hypertension_in_Pregnancy}
@@ -411,6 +414,7 @@ well.
 \input{chapters/Chronic_Rhinosinusitis}
 \input{chapters/Chronic_Traumatic_Encephalopathy}
 \input{chapters/Chronic_Tubulointerstitial_Nephritis}
+\input{chapters/Chronic_Venous_Insufficiency}
 \input{chapters/Cirrhosis}
 \input{chapters/Cleft_Lip_and_Palate}
 \input{chapters/Clostridioides_difficile_Colitis}
@@ -419,10 +423,11 @@ well.
 \input{chapters/Coccidioidomycosis_Valley_Fever}
 \input{chapters/Cogans_Syndrome}
 \input{chapters/Coloboma}
+\input{chapters/Color_Blindness}
 \input{chapters/Colorectal_Adenoma}
 \input{chapters/Colorectal_Cancer}
-\input{chapters/Color_Blindness}
 \input{chapters/Coma}
+\input{chapters/Common_Cold}
 \input{chapters/Common_Variable_Immunodeficiency}
 \input{chapters/Community_Acquired_Pneumonia}
 \input{chapters/Compartment_Syndrome}
@@ -440,6 +445,7 @@ well.
 \input{chapters/Convergence_Insufficiency}
 \input{chapters/Copper_Deficiency_and_Excess}
 \input{chapters/Coronary_Artery_Disease}
+\input{chapters/COVID_19}
 \input{chapters/Creutzfeldt_Jakob_Disease_CJD}
 \input{chapters/Cri_du_Chat_Syndrome}
 \input{chapters/Crohns_Disease}
@@ -447,8 +453,8 @@ well.
 \input{chapters/Cryoglobulinemic_Vasculitis}
 \input{chapters/Cryptococcosis}
 \input{chapters/Cryptorchidism_Undescended_Testis}
-\input{chapters/Cushing_Syndrome}
 \input{chapters/Cushings_Syndrome}
+\input{chapters/Cushing_Syndrome}
 \input{chapters/Cyanide_Toxicity}
 \input{chapters/Cyclospora_cayetanensis}
 \input{chapters/Cyclothymic_Disorder}
@@ -461,16 +467,17 @@ well.
 \input{chapters/Delusional_Disorder}
 \input{chapters/Dementia_with_Lewy_Bodies}
 \input{chapters/Dengue_Fever}
+\input{chapters/Dental_Caries}
 \input{chapters/Dermatitis_Herpetiformis}
 \input{chapters/Dermatomyositis}
-\input{chapters/Dermatomyositis_skin}
 \input{chapters/Deviated_Nasal_Septum}
-\input{chapters/DiGeorge_Syndrome}
 \input{chapters/Diabetes_Insipidus}
 \input{chapters/Diabetic_Ketoacidosis}
 \input{chapters/Diabetic_Nephropathy}
 \input{chapters/Diabetic_Peripheral_Neuropathic_Pain}
 \input{chapters/Diabetic_Retinopathy}
+\input{chapters/Ambiguous_Genitalia_Disorders_of_Sex_Development}
+\input{chapters/DiGeorge_Syndrome}
 \input{chapters/Digoxin_Toxicity}
 \input{chapters/Dilated_Cardiomyopathy}
 \input{chapters/Diphtheria}
@@ -489,6 +496,7 @@ well.
 \input{chapters/Duodenal_Ulcer}
 \input{chapters/Dupuytren_Contracture}
 \input{chapters/Dysbetalipoproteinemia}
+\input{chapters/Dyslipidemia}
 \input{chapters/Dysmenorrhea}
 \input{chapters/Dystonia}
 \input{chapters/Eastern_Equine_Encephalitis}
@@ -500,17 +508,13 @@ well.
 \input{chapters/Ehrlichiosis}
 \input{chapters/Electrical_Injury_and_Lightning_Strike}
 \input{chapters/Empyema}
-\input{chapters/End_Stage_Renal_Disease}
 \input{chapters/Endometrial_Uterine_Cancer}
 \input{chapters/Endometriosis}
-\input{chapters/Endometriosis_reproductive}
 \input{chapters/Eosinophilic_Esophagitis}
 \input{chapters/Eosinophilic_Fasciitis_Shulman_Syndrome}
 \input{chapters/Eosinophilic_Granulomatosis_with_Polyangiitis}
 \input{chapters/Epidermolysis_Bullosa}
-\input{chapters/Epidural_Hematoma}
 \input{chapters/Epiglottitis}
-\input{chapters/Epiglottitis_throat}
 \input{chapters/Epilepsy}
 \input{chapters/Epistaxis}
 \input{chapters/Epstein_Barr_Virus_Infectious_Mononucleosis_Systemic_Aspects}
@@ -532,10 +536,10 @@ well.
 \input{chapters/Fat_Necrosis_of_the_Breast}
 \input{chapters/Febrile_Seizures}
 \input{chapters/Fecal_Incontinence}
+\input{chapters/Female_Infertility}
 \input{chapters/Fibroadenoma}
 \input{chapters/Fibrocystic_Changes}
 \input{chapters/Fibromyalgia}
-\input{chapters/Fibromyalgia_pain}
 \input{chapters/Fibrous_Dysplasia}
 \input{chapters/Fifth_Disease_Erythema_Infectiosum_Parvovirus_B19}
 \input{chapters/Filariasis_Lymphatic_Filariasis}
@@ -548,8 +552,8 @@ well.
 \input{chapters/Frailty}
 \input{chapters/Friedreichs_Ataxia}
 \input{chapters/Frontotemporal_Dementia}
-\input{chapters/Frontotemporal_Dementia_geriatric}
 \input{chapters/Fuchs_Endothelial_Dystrophy}
+\input{chapters/Functional_Dyspepsia}
 \input{chapters/Fungal_Sinusitis}
 \input{chapters/Galactocele}
 \input{chapters/Galactosemia}
@@ -582,26 +586,24 @@ well.
 \input{chapters/Graves_Eye_Disease}
 \input{chapters/Guillain_Barre_Syndrome}
 \input{chapters/Gynecomastia}
-\input{chapters/HELLP_Syndrome}
-\input{chapters/HIVAIDS}
 \input{chapters/Haff_Disease}
 \input{chapters/Hallucinogen_Toxicity}
 \input{chapters/Hallux_Valgus}
 \input{chapters/Hand_Foot_and_Mouth_Disease}
 \input{chapters/Hantavirus_Pulmonary_Syndrome}
 \input{chapters/Hashimoto_Thyroiditis}
-\input{chapters/Head_Lice_Pediculosis_Capitis}
 \input{chapters/Headache_Attributed_to_Giant_Cell_Arteritis}
 \input{chapters/Headache_Attributed_to_Intracranial_Hypertension}
 \input{chapters/Headache_Attributed_to_Intracranial_Hypotension}
 \input{chapters/Headache_Attributed_to_Sinusitis}
 \input{chapters/Headache_in_Brain_Tumors}
+\input{chapters/Head_Lice_Pediculosis_Capitis}
 \input{chapters/Heart_Block_AV_Block}
 \input{chapters/Heart_Failure_with_Preserved_Ejection_Fraction}
-\input{chapters/Heart_Failure_with_Preserved_Ejection_Fraction_heart}
 \input{chapters/Heart_Failure_with_Reduced_Ejection_Fraction}
 \input{chapters/Heat_Stroke_and_Hyperthermia}
 \input{chapters/Helicobacter_Pylori_Infection}
+\input{chapters/HELLP_Syndrome}
 \input{chapters/Hemicrania_Continua}
 \input{chapters/Hemolytic_Anemias}
 \input{chapters/Hemolytic_Uremic_Syndrome_HUS}
@@ -611,7 +613,6 @@ well.
 \input{chapters/Hemorrhagic_Stroke}
 \input{chapters/Hemorrhoids}
 \input{chapters/Henoch_Schonlein_Purpura_IgA_Vasculitis}
-\input{chapters/Herniated_Disc}
 \input{chapters/Hepatic_Encephalopathy}
 \input{chapters/Hepatitis_A}
 \input{chapters/Hepatitis_B}
@@ -622,8 +623,8 @@ well.
 \input{chapters/Hepatocellular_Carcinoma}
 \input{chapters/Hereditary_Angioedema}
 \input{chapters/Hereditary_Hemochromatosis}
-\input{chapters/Hereditary_Hemochromatosis_nutrition}
 \input{chapters/Hereditary_Spherocytosis}
+\input{chapters/Herniated_Disc}
 \input{chapters/Herpangina}
 \input{chapters/Herpes_Simplex}
 \input{chapters/Herpes_Zoster}
@@ -631,13 +632,13 @@ well.
 \input{chapters/Hip_Fracture}
 \input{chapters/Hirschsprung_Disease}
 \input{chapters/Histoplasmosis}
+\input{chapters/HIVAIDS}
 \input{chapters/Hoarding_Disorder}
 \input{chapters/Hodgkin_Lymphoma}
 \input{chapters/Homocystinuria}
 \input{chapters/Hookworm_Soil_Transmitted_Helminths}
 \input{chapters/Hordeolum_Stye_and_Chalazion}
 \input{chapters/Human_Metapneumovirus_hMPV}
-\input{chapters/Human_Metapneumovirus_hMPV_pediatric}
 \input{chapters/Huntingtons_Disease}
 \input{chapters/Hydrogen_Sulfide_Toxicity}
 \input{chapters/Hydronephrosis}
@@ -676,6 +677,7 @@ well.
 \input{chapters/Inflammatory_Breast_Cancer}
 \input{chapters/Influenza}
 \input{chapters/Insomnia_in_the_Context_of_MedicalPsychiatric_Disorders}
+\input{chapters/Epidural_Hematoma}
 \input{chapters/Intraductal_Papillary_Mucinous_Neoplasm_IPMN}
 \input{chapters/Intraductal_Papilloma}
 \input{chapters/Intrauterine_Growth_Restriction}
@@ -694,10 +696,10 @@ well.
 \input{chapters/Jet_Lag_Disorder}
 \input{chapters/Juvenile_Nasopharyngeal_Angiofibroma_JNA}
 \input{chapters/Kawasaki_Disease}
-\input{chapters/Kawasaki_Disease_pediatric}
 \input{chapters/Keratitis}
 \input{chapters/Keratoconus}
 \input{chapters/Kidney_Cancer_Renal_Cell_Carcinoma}
+\input{chapters/End_Stage_Renal_Disease}
 \input{chapters/Kikuchi_Fujimoto_Disease}
 \input{chapters/Kleine_Levin_Syndrome}
 \input{chapters/Klinefelter_Syndrome_47XXY}
@@ -729,7 +731,6 @@ well.
 \input{chapters/Macular_Edema}
 \input{chapters/Macular_Hole}
 \input{chapters/Macular_Pucker}
-\input{chapters/MDMA_Ecstasy_Toxicity}
 \input{chapters/Major_Depressive_Disorder_MDD}
 \input{chapters/Malaria_Plasmodium_spp}
 \input{chapters/Male_Breast_Cancer}
@@ -745,9 +746,10 @@ well.
 \input{chapters/Marfan_Syndrome}
 \input{chapters/Marine_Envenomation}
 \input{chapters/Massive_Splenomegaly}
-\input{chapters/Mastitis_Puerperal}
 \input{chapters/Mastitis_and_Breast_Abscess}
+\input{chapters/Mastitis_Puerperal}
 \input{chapters/McArdle_Disease}
+\input{chapters/MDMA_Ecstasy_Toxicity}
 \input{chapters/Measles_Rubeola}
 \input{chapters/Meconium_Aspiration_Syndrome}
 \input{chapters/Medication_Overuse_Headache}
@@ -758,6 +760,7 @@ well.
 \input{chapters/Meningioma}
 \input{chapters/Mercury_Toxicity}
 \input{chapters/Mesothelioma}
+\input{chapters/Non_Alcoholic_Fatty_Liver_Disease}
 \input{chapters/Metabolic_Syndrome}
 \input{chapters/Metformin_Overdose}
 \input{chapters/Methemoglobinemia}
@@ -790,10 +793,6 @@ well.
 \input{chapters/Myofascial_Pain_Syndrome}
 \input{chapters/Myopia}
 \input{chapters/Myotonic_Dystrophy}
-\input{chapters/NREM_Parasomnias_Confusional_Arousals}
-\input{chapters/NREM_Parasomnias_Sleep_Related_Eating_Disorder}
-\input{chapters/NREM_Parasomnias_Sleep_Terrors}
-\input{chapters/NREM_Parasomnias_Sleepwalking}
 \input{chapters/Narcissistic_Personality_Disorder}
 \input{chapters/Narcolepsy_Type_1}
 \input{chapters/Narcolepsy_Type_2}
@@ -815,18 +814,20 @@ well.
 \input{chapters/Neurofibromatosis_Type_1}
 \input{chapters/New_Daily_Persistent_Headache}
 \input{chapters/Non_24_Hour_Sleep_Wake_Rhythm_Disorder}
-\input{chapters/Non_Alcoholic_Fatty_Liver_Disease}
 \input{chapters/Non_Allergic_Rhinitis}
 \input{chapters/Non_Gonococcal_Urethritis_NGU}
 \input{chapters/Non_Hodgkin_Lymphoma}
 \input{chapters/Normal_Pressure_Hydrocephalus}
 \input{chapters/Norovirus}
+\input{chapters/NREM_Parasomnias_Confusional_Arousals}
+\input{chapters/NREM_Parasomnias_Sleep_Related_Eating_Disorder}
+\input{chapters/NREM_Parasomnias_Sleep_Terrors}
+\input{chapters/NREM_Parasomnias_Sleepwalking}
 \input{chapters/Nummular_Dermatitis}
 \input{chapters/Obesity}
 \input{chapters/Obesity_Hypoventilation_Syndrome}
 \input{chapters/Obsessive_Compulsive_Disorder_OCD}
 \input{chapters/Obstructive_Sleep_Apnea}
-\input{chapters/Obstructive_Sleep_Apnea_throat}
 \input{chapters/Occipital_Neuralgia}
 \input{chapters/Ocular_Histoplasmosis_Syndrome}
 \input{chapters/Oculocutaneous_Albinism}
@@ -852,7 +853,6 @@ well.
 \input{chapters/Otitis_Externa}
 \input{chapters/Otosclerosis}
 \input{chapters/Ovarian_Cancer}
-\input{chapters/Ovarian_Cancer_reproductive}
 \input{chapters/Pagets_Disease_of_Bone}
 \input{chapters/Pagets_Disease_of_the_Nipple}
 \input{chapters/Pancreatic_Adenocarcinoma}
@@ -866,7 +866,6 @@ well.
 \input{chapters/Patent_Ductus_Arteriosus_PDA_in_Prematurity}
 \input{chapters/Pediatric_Appendicitis}
 \input{chapters/Pelvic_Inflammatory_Disease}
-\input{chapters/Pelvic_Inflammatory_Disease_reproductive}
 \input{chapters/Pemphigus_Vulgaris}
 \input{chapters/Penile_Cancer}
 \input{chapters/Penile_Fracture}
@@ -882,7 +881,6 @@ well.
 \input{chapters/Periventricular_Leukomalacia_PVL}
 \input{chapters/Persistent_Depressive_Disorder_Dysthymia}
 \input{chapters/Persistent_Pulmonary_Hypertension_of_the_Newborn_PPHN}
-\input{chapters/Persistent_Vegetative_State}
 \input{chapters/Pertussis_Whooping_Cough}
 \input{chapters/Peyronies_Disease}
 \input{chapters/Phantom_Limb_Pain}
@@ -894,8 +892,8 @@ well.
 \input{chapters/Pilonidal_Sinus}
 \input{chapters/Pituitary_Adenoma}
 \input{chapters/Placenta_Accreta_Spectrum}
-\input{chapters/Placenta_Previa}
 \input{chapters/Placental_Abruption}
+\input{chapters/Placenta_Previa}
 \input{chapters/Plague_Yersinia_pestis}
 \input{chapters/Plantar_Fasciitis}
 \input{chapters/Pleurisy}
@@ -905,25 +903,24 @@ well.
 \input{chapters/Poliomyelitis}
 \input{chapters/Polyarteritis_Nodosa}
 \input{chapters/Polycystic_Ovary_Syndrome}
-\input{chapters/Polycystic_Ovary_Syndrome_reproductive}
 \input{chapters/Polycythemia_Vera}
 \input{chapters/Polyhydramnios_and_Oligohydramnios}
 \input{chapters/Polymyalgia_Rheumatica}
 \input{chapters/Polymyositis}
 \input{chapters/Porphyrias}
 \input{chapters/Portal_Hypertension}
-\input{chapters/Post_Traumatic_Headache}
-\input{chapters/Post_Traumatic_Stress_Disorder_PTSD}
 \input{chapters/Postherpetic_Neuralgia}
 \input{chapters/Postpartum_Cardiomyopathy}
 \input{chapters/Postpartum_Depression}
 \input{chapters/Postpartum_Endometritis}
 \input{chapters/Postpartum_Hemorrhage}
 \input{chapters/Postpartum_Thyroiditis}
+\input{chapters/Post_Traumatic_Headache}
+\input{chapters/Post_Traumatic_Stress_Disorder_PTSD}
 \input{chapters/Prader_Willi_Syndrome}
 \input{chapters/Preeclampsia}
-\input{chapters/Premature_Ovarian_Insufficiency}
 \input{chapters/Premature_Rupture_of_Membranes}
+\input{chapters/Premature_Ovarian_Insufficiency}
 \input{chapters/Premenstrual_Syndrome_Premenstrual_Dysphoric_Disorder}
 \input{chapters/Presbycusis}
 \input{chapters/Presbyopia}
@@ -941,20 +938,19 @@ well.
 \input{chapters/Prostate_Cancer}
 \input{chapters/Psoriasis}
 \input{chapters/Psoriatic_Arthritis}
-\input{chapters/Psoriatic_Arthritis_skin}
 \input{chapters/Psychophysiologic_Insomnia}
 \input{chapters/Pterygium}
 \input{chapters/Pulmonary_Embolism}
 \input{chapters/Pulmonary_Hypertension}
 \input{chapters/Pyelonephritis}
-\input{chapters/REM_Parasomnias_Nightmare_Disorder}
-\input{chapters/REM_Parasomnias_REM_Sleep_Behavior_Disorder}
-\input{chapters/REM_Parasomnias_Recurrent_Isolated_Sleep_Paralysis}
 \input{chapters/Rabies}
 \input{chapters/Radiation_Sickness_Acute_Radiation_Syndrome}
 \input{chapters/Reactive_Arthritis}
 \input{chapters/Recurrent_Pregnancy_Loss}
 \input{chapters/Relapsing_Polychondritis}
+\input{chapters/REM_Parasomnias_Nightmare_Disorder}
+\input{chapters/REM_Parasomnias_Recurrent_Isolated_Sleep_Paralysis}
+\input{chapters/REM_Parasomnias_REM_Sleep_Behavior_Disorder}
 \input{chapters/Renal_Osteodystrophy}
 \input{chapters/Renal_Tubular_Acidosis}
 \input{chapters/Respiratory_Distress_Syndrome_RDS}
@@ -966,12 +962,11 @@ well.
 \input{chapters/Retinoblastoma}
 \input{chapters/Retinopathy_of_Prematurity}
 \input{chapters/Retinopathy_of_Prematurity_ROP}
-\input{chapters/Rh_Incompatibility_Hemolytic_Disease_of_the_Newborn}
 \input{chapters/Rhabdomyolysis}
 \input{chapters/Rhabdomyosarcoma}
 \input{chapters/Rheumatic_Heart_Disease}
 \input{chapters/Rheumatoid_Arthritis}
-\input{chapters/Rheumatoid_Arthritis_lymph}
+\input{chapters/Rh_Incompatibility_Hemolytic_Disease_of_the_Newborn}
 \input{chapters/Rickets_and_Osteomalacia}
 \input{chapters/Rocky_Mountain_Spotted_Fever}
 \input{chapters/Rosacea}
@@ -980,13 +975,8 @@ well.
 \input{chapters/Rotator_Cuff_Tendinopathy_Impingement}
 \input{chapters/Rotavirus}
 \input{chapters/Rubella}
-\input{chapters/SIADH}
-\input{chapters/SSRI_Overdose_and_Serotonin_Syndrome}
-\input{chapters/SUNCT_and_SUNA}
 \input{chapters/Salicylate_Aspirin_Overdose}
 \input{chapters/Sarcoidosis}
-\input{chapters/Sarcoidosis_lungs}
-\input{chapters/Sarcoidosis_lymph}
 \input{chapters/Sarcopenia}
 \input{chapters/Sarcopenic_Obesity}
 \input{chapters/Scabies}
@@ -1006,8 +996,9 @@ well.
 \input{chapters/Severe_Combined_Immunodeficiency}
 \input{chapters/Shift_Work_Sleep_Disorder}
 \input{chapters/Short_Bowel_Syndrome}
-\input{chapters/Sick_Sinus_Syndrome}
+\input{chapters/SIADH}
 \input{chapters/Sickle_Cell_Disease}
+\input{chapters/Sick_Sinus_Syndrome}
 \input{chapters/Sideroblastic_Anemia}
 \input{chapters/Silicosis}
 \input{chapters/Sleep_Related_Bruxism}
@@ -1028,6 +1019,7 @@ well.
 \input{chapters/Splenomegaly}
 \input{chapters/Spontaneous_Abortion_Miscarriage}
 \input{chapters/Squamous_Cell_Carcinoma}
+\input{chapters/SSRI_Overdose_and_Serotonin_Syndrome}
 \input{chapters/Stargardt_Disease}
 \input{chapters/Stevens_Johnson_Syndrome_and_Toxic_Epidermal_Necrolysis}
 \input{chapters/Stillbirth_Intrauterine_Fetal_Demise}
@@ -1036,6 +1028,7 @@ well.
 \input{chapters/Strabismus}
 \input{chapters/Subdural_Hematoma}
 \input{chapters/Sudden_Sensorineural_Hearing_Loss}
+\input{chapters/SUNCT_and_SUNA}
 \input{chapters/Supraventricular_Tachycardia_SVT}
 \input{chapters/Syphilis_Treponema_pallidum}
 \input{chapters/Systemic_Lupus_Erythematosus}
@@ -1051,8 +1044,8 @@ well.
 \input{chapters/Thalassemia}
 \input{chapters/Theophylline_Overdose}
 \input{chapters/Thrombotic_Thrombocytopenic_Purpura}
-\input{chapters/Thyroid_Nodules_and_Cancer}
 \input{chapters/Thyroiditis}
+\input{chapters/Thyroid_Nodules_and_Cancer}
 \input{chapters/Tinea_Infections}
 \input{chapters/Tinea_Versicolor_Pityriasis_Versicolor}
 \input{chapters/Tinnitus}
@@ -1077,19 +1070,20 @@ well.
 \input{chapters/Typhoid_Fever_Salmonella_typhi}
 \input{chapters/Ulcerative_Colitis}
 \input{chapters/Undifferentiated_Connective_Tissue_Disease}
+\input{chapters/Persistent_Vegetative_State}
 \input{chapters/Urea_Cycle_Disorders}
 \input{chapters/Urinary_Incontinence}
-\input{chapters/Urinary_Incontinence_kidneys}
+\input{chapters/Urinary_Tract_Infection}
 \input{chapters/Urosepsis}
 \input{chapters/Urticaria}
+\input{chapters/Usher_Syndrome}
 \input{chapters/Uterine_Fibroids}
 \input{chapters/Uterine_Rupture}
-\input{chapters/Usher_Syndrome}
 \input{chapters/Uveitis}
 \input{chapters/Vaginal_Cancer}
-\input{chapters/Vaginal_Cancer_reproductive}
 \input{chapters/Variant_CJD_Mad_Cow_Disease}
 \input{chapters/Varicella_Zoster_Systemic_Aspects}
+\input{chapters/Varicose_Veins}
 \input{chapters/Vasa_Previa}
 \input{chapters/Vascular_Dementia}
 \input{chapters/Ventricular_Tachycardia}
@@ -1115,7 +1109,6 @@ well.
 \input{chapters/Vocal_Cord_Paralysis}
 \input{chapters/Von_Willebrand_Disease}
 \input{chapters/Vulvar_Cancer}
-\input{chapters/Vulvar_Cancer_reproductive}
 \input{chapters/Vulvovaginal_Candidiasis}
 \input{chapters/Warts}
 \input{chapters/West_Nile_Virus}

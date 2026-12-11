@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1080" viewBox="0 0 1440 1080">
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#b84b55"/></marker></defs>
+<rect width="1440" height="1080" fill="#f5f8fc"/><rect width="1440" height="112" fill="#163a5f"/>
+<text x="64" y="74" fill="#fff" font-family="Arial,sans-serif" font-size="43" font-weight="700">Germinal matrix / intraventricular hemorrhage</text>
+<text x="64" y="154" fill="#475569" font-family="Arial,sans-serif" font-size="25">Bleeding begins near the ventricles in the fragile germinal matrix</text>
+
+<path d="M260 370 C250 250 365 190 500 220 C620 180 770 255 760 380 C810 490 735 650 625 680 L390 680 C275 630 210 500 260 370 Z" fill="#f2d4cf" stroke="#a96671" stroke-width="7"/>
+<path d="M420 360 C450 320 485 320 510 360 C535 320 570 320 600 360 L590 500 C550 525 525 515 510 485 C495 515 470 525 430 500 Z" fill="#dcebf3" stroke="#5b849c" stroke-width="6"/>
+<path d="M390 342 C420 300 455 300 485 335 M535 335 C565 300 600 300 630 342" fill="none" stroke="#b84b55" stroke-width="24" stroke-linecap="round"/>
+<path d="M397 345 C430 315 456 316 480 340 M540 340 C565 316 590 315 623 345" fill="none" stroke="#f2c15f" stroke-width="8"/>
+<text x="80" y="288" font-size="24" fill="#76313b" font-weight="700">Germinal matrix</text><path d="M255 295 L405 340" stroke="#76313b" stroke-width="4"/>
+<text x="490" y="570" font-size="24" fill="#315e78" font-weight="700">Ventricles</text>
+<rect x="900" y="250" width="410" height="160" rx="22" fill="#fff3f2" stroke="#ecc0bf" stroke-width="3"/><text x="940" y="305" font-size="27" fill="#76313b" font-weight="700">Fragile vessel region</text><text x="940" y="354" font-size="22" fill="#334155">Most relevant in very preterm infants</text>
+<rect x="900" y="475" width="410" height="200" rx="22" fill="#eef7fb" stroke="#b9d6e4" stroke-width="3"/><text x="940" y="530" font-size="27" fill="#244e67" font-weight="700">Possible extension</text><text x="940" y="579" font-size="22" fill="#334155">Blood may enter the ventricles;</text><text x="940" y="614" font-size="22" fill="#334155">severity and associated injury vary</text>
+
+<rect x="60" y="930" width="1320" height="92" rx="18" fill="#fff6df" stroke="#e8cc80" stroke-width="2"/>
+<text x="92" y="970" fill="#674c11" font-family="Arial,sans-serif" font-size="22" font-weight="700">Shows the germinal matrix beside the ventricles and the potential extension of bleeding.</text>
+</svg>
