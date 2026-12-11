@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1080" viewBox="0 0 1440 1080"><rect width="1440" height="1080" fill="#f5f7fb"/><rect width="1440" height="18" fill="#147d80"/>
+<text x="72" y="112" font-family="Arial" font-size="55" font-weight="700" fill="#15334b">Syphilis</text>
+<text x="74" y="164" font-family="Arial" font-size="25" fill="#526777">Untreated syphilis has distinct stages; symptoms can be absent between them.</text>
+<rect x="70" y="220" width="416" height="710" rx="24" fill="#fff" stroke="#d9e2eb" stroke-width="3"/><rect x="70" y="220" width="416" height="115" rx="24" fill="#e1f1f0"/><circle cx="124" cy="277" r="29" fill="#147d80"/><text x="124" y="288" text-anchor="middle" font-family="Arial" font-size="30" font-weight="700" fill="#fff">1</text>
+<text x="170" y="288" font-family="Arial" font-size="24" font-weight="700" fill="#15334b">PRIMARY</text>
+<path d="M 278.0 555 C 182.0 500 220.0 437 256.0 463 C 293.0 410 361.0 460 278.0 555" fill="#f1b8ad" stroke="#b65355" stroke-width="7"/>
+<path d="M 238.0 485 L 263.0 485 L 273.0 458 L 286.0 510 L 299.0 485 L 320.0 485" fill="none" stroke="#147d80" stroke-width="7"/>
+<text x="104" y="635" font-family="Arial" font-size="24" fill="#263e50">A chancre may occur at the</text>
+<text x="104" y="671" font-family="Arial" font-size="24" fill="#263e50">infection site, but it can be</text>
+<text x="104" y="707" font-family="Arial" font-size="24" fill="#263e50">subtle or unnoticed.</text>
+<rect x="510" y="220" width="416" height="710" rx="24" fill="#fff" stroke="#d9e2eb" stroke-width="3"/><rect x="510" y="220" width="416" height="115" rx="24" fill="#e1f1f0"/><circle cx="564" cy="277" r="29" fill="#147d80"/><text x="564" y="288" text-anchor="middle" font-family="Arial" font-size="30" font-weight="700" fill="#fff">2</text>
+<text x="610" y="288" font-family="Arial" font-size="24" font-weight="700" fill="#15334b">SECONDARY &amp; LATENT</text>
+<path d="M 718.0 555 C 622.0 500 660.0 437 696.0 463 C 733.0 410 801.0 460 718.0 555" fill="#f1b8ad" stroke="#b65355" stroke-width="7"/>
+<path d="M 678.0 485 L 703.0 485 L 713.0 458 L 726.0 510 L 739.0 485 L 760.0 485" fill="none" stroke="#147d80" stroke-width="7"/>
+<text x="544" y="635" font-family="Arial" font-size="24" fill="#263e50">Rash or other symptoms can</text>
+<text x="544" y="671" font-family="Arial" font-size="24" fill="#263e50">occur; latent infection has no</text>
+<text x="544" y="707" font-family="Arial" font-size="24" fill="#263e50">visible symptoms.</text>
+<rect x="950" y="220" width="416" height="710" rx="24" fill="#fff" stroke="#d9e2eb" stroke-width="3"/><rect x="950" y="220" width="416" height="115" rx="24" fill="#e1f1f0"/><circle cx="1004" cy="277" r="29" fill="#147d80"/><text x="1004" y="288" text-anchor="middle" font-family="Arial" font-size="30" font-weight="700" fill="#fff">3</text>
+<text x="1050" y="288" font-family="Arial" font-size="24" font-weight="700" fill="#15334b">LATER DISEASE</text>
+<path d="M 1158.0 555 C 1062.0 500 1100.0 437 1136.0 463 C 1173.0 410 1241.0 460 1158.0 555" fill="#f1b8ad" stroke="#b65355" stroke-width="7"/>
+<path d="M 1118.0 485 L 1143.0 485 L 1153.0 458 L 1166.0 510 L 1179.0 485 L 1200.0 485" fill="none" stroke="#147d80" stroke-width="7"/>
+<text x="984" y="635" font-family="Arial" font-size="24" fill="#263e50">Tertiary disease can affect</text>
+<text x="984" y="671" font-family="Arial" font-size="24" fill="#263e50">organs years later. Syphilis</text>
+<text x="984" y="707" font-family="Arial" font-size="24" fill="#263e50">can also affect the nervous</text>
+<text x="984" y="743" font-family="Arial" font-size="24" fill="#263e50">system at any stage.</text>
+<text x="72" y="1008" font-family="Arial" font-size="20" fill="#667987">Schematic educational illustration · Individual presentations and clinical decisions vary</text></svg>

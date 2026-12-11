@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1448" height="1086" viewBox="0 0 1448 1086">
+  <rect width="1448" height="1086" fill="#ffffff"/>
+  <rect x="18" y="16" width="1412" height="118" rx="24" fill="#082b50"/>
+  <text x="724" y="91" text-anchor="middle" font-family="Arial,sans-serif" font-size="54" font-weight="700" fill="#ffffff">Balanitis and Balanoposthitis</text>
+  <text x="724" y="180" text-anchor="middle" font-family="Arial,sans-serif" font-size="30" fill="#16334f">The terms describe which tissue is inflamed; they do not identify one specific cause.</text>
+
+  <defs>
+    <g id="anatomy">
+      <!-- Simplified, nonsexual schematic of glans and foreskin -->
+      <path d="M-58 170 C-56 82 -44 15 -31 -40 C-24 -68 -14 -82 0 -84 C14 -82 24 -68 31 -40 C44 15 56 82 58 170 Z" fill="#f0c7ad" stroke="#73564f" stroke-width="5"/>
+      <path d="M-83 -41 C-69 -102 -39 -132 0 -133 C39 -132 69 -102 83 -41 C66 -22 48 -12 0 -10 C-48 -12 -66 -22 -83 -41 Z" fill="#e9b79c" stroke="#73564f" stroke-width="5"/>
+      <path d="M-67 -42 C-53 -88 -30 -108 0 -109 C30 -108 53 -88 67 -42 C46 -31 24 -27 0 -27 C-24 -27 -46 -31 -67 -42 Z" fill="#f4d5c2" stroke="#8c6a60" stroke-width="4"/>
+      <path d="M-83 -41 C-69 -102 -39 -132 0 -133 C39 -132 69 -102 83 -41" fill="none" stroke="#73564f" stroke-width="8" stroke-linecap="round"/>
+      <path d="M-58 -38 C-42 -73 -23 -85 0 -85 C23 -85 42 -73 58 -38" fill="none" stroke="#73564f" stroke-width="5" stroke-linecap="round"/>
+    </g>
+  </defs>
+
+  <g font-family="Arial,sans-serif">
+    <rect x="28" y="228" width="444" height="578" rx="24" fill="#f5fbfd" stroke="#117984" stroke-width="4"/>
+    <rect x="502" y="228" width="444" height="578" rx="24" fill="#f5fbfd" stroke="#117984" stroke-width="4"/>
+    <rect x="976" y="228" width="444" height="578" rx="24" fill="#f5fbfd" stroke="#117984" stroke-width="4"/>
+
+    <text x="250" y="290" text-anchor="middle" font-size="36" font-weight="700" fill="#082b50">Balanitis</text>
+    <text x="724" y="290" text-anchor="middle" font-size="36" font-weight="700" fill="#082b50">Posthitis</text>
+    <text x="1198" y="290" text-anchor="middle" font-size="34" font-weight="700" fill="#082b50">Balanoposthitis</text>
+
+    <g transform="translate(250 475) scale(0.72)">
+      <use href="#anatomy"/>
+      <path d="M-67 -42 C-53 -88 -30 -108 0 -109 C30 -108 53 -88 67 -42 C46 -31 24 -27 0 -27 C-24 -27 -46 -31 -67 -42 Z" fill="#ef766d" opacity="0.88"/>
+      <path d="M-83 -41 C-69 -102 -39 -132 0 -133 C39 -132 69 -102 83 -41" fill="none" stroke="#73564f" stroke-width="8" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(724 475) scale(0.72)">
+      <use href="#anatomy"/>
+      <path d="M-83 -41 C-69 -102 -39 -132 0 -133 C39 -132 69 -102 83 -41 C66 -22 48 -12 0 -10 C-48 -12 -66 -22 -83 -41 Z M-67 -42 C-53 -88 -30 -108 0 -109 C30 -108 53 -88 67 -42 C46 -31 24 -27 0 -27 C-24 -27 -46 -31 -67 -42 Z" fill="#ef766d" fill-rule="evenodd" opacity="0.9"/>
+      <path d="M-67 -42 C-53 -88 -30 -108 0 -109 C30 -108 53 -88 67 -42" fill="none" stroke="#73564f" stroke-width="5" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(1198 475) scale(0.72)">
+      <use href="#anatomy"/>
+      <path d="M-67 -42 C-53 -88 -30 -108 0 -109 C30 -108 53 -88 67 -42 C46 -31 24 -27 0 -27 C-24 -27 -46 -31 -67 -42 Z" fill="#ef766d" opacity="0.88"/>
+      <path d="M-83 -41 C-69 -102 -39 -132 0 -133 C39 -132 69 -102 83 -41 C66 -22 48 -12 0 -10 C-48 -12 -66 -22 -83 -41 Z" fill="#ef766d" opacity="0.88"/>
+    </g>
+
+    <text x="250" y="655" text-anchor="middle" font-size="26" fill="#16334f">Glans inflammation</text>
+    <text x="724" y="655" text-anchor="middle" font-size="26" fill="#16334f">Foreskin inflammation</text>
+    <text x="1198" y="655" text-anchor="middle" font-size="26" fill="#16334f">Glans and foreskin inflammation</text>
+    <text x="250" y="708" text-anchor="middle" font-size="20" fill="#526779">Shading is schematic</text>
+    <text x="724" y="708" text-anchor="middle" font-size="20" fill="#526779">Shading is schematic</text>
+    <text x="1198" y="708" text-anchor="middle" font-size="20" fill="#526779">Shading is schematic</text>
+
+    <rect x="28" y="846" width="1392" height="190" rx="24" fill="#e9f6f6" stroke="#117984" stroke-width="3"/>
+    <text x="724" y="906" text-anchor="middle" font-size="31" font-weight="700" fill="#082b50">Descriptive terms, not one specific diagnosis</text>
+    <text x="724" y="958" text-anchor="middle" font-size="25" fill="#16334f">Possible causes include infection, inflammatory skin disease, and irritation.</text>
+    <text x="724" y="1000" text-anchor="middle" font-size="25" fill="#16334f">Appearance alone may not identify the cause; clinical assessment may be needed.</text>
+  </g>
+</svg>

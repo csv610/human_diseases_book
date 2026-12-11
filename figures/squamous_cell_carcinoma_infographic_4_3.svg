@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1080" viewBox="0 0 1440 1080"><rect width="1440" height="1080" fill="#f5f7fb"/><rect width="1440" height="18" fill="#147d80"/>
+<text x="72" y="112" font-family="Arial" font-size="55" font-weight="700" fill="#15334b">Squamous cell carcinoma</text>
+<text x="74" y="164" font-family="Arial" font-size="25" fill="#526777">A skin cancer that begins in squamous cells of the epidermis.</text>
+<rect x="70" y="220" width="416" height="710" rx="24" fill="#fff" stroke="#d9e2eb" stroke-width="3"/><rect x="70" y="220" width="416" height="115" rx="24" fill="#e1f1f0"/><circle cx="124" cy="277" r="29" fill="#147d80"/><text x="124" y="288" text-anchor="middle" font-family="Arial" font-size="30" font-weight="700" fill="#fff">1</text>
+<text x="170" y="288" font-family="Arial" font-size="24" font-weight="700" fill="#15334b">EPIDERMIS</text>
+<ellipse cx="278.0" cy="485" rx="105" ry="64" fill="#fff3e8" stroke="#ce7954" stroke-width="8"/>
+<circle cx="278.0" cy="485" r="27" fill="#d85f4a"/>
+<path d="M 205.0 485 Q 278.0 437 351.0 485" fill="none" stroke="#147d80" stroke-width="9"/>
+<text x="104" y="635" font-family="Arial" font-size="24" fill="#263e50">Squamous cells form much of the</text>
+<text x="104" y="671" font-family="Arial" font-size="24" fill="#263e50">outer skin layer.</text>
+<rect x="510" y="220" width="416" height="710" rx="24" fill="#fff" stroke="#d9e2eb" stroke-width="3"/><rect x="510" y="220" width="416" height="115" rx="24" fill="#e1f1f0"/><circle cx="564" cy="277" r="29" fill="#147d80"/><text x="564" y="288" text-anchor="middle" font-family="Arial" font-size="30" font-weight="700" fill="#fff">2</text>
+<text x="610" y="288" font-family="Arial" font-size="24" font-weight="700" fill="#15334b">CELL DAMAGE</text>
+<ellipse cx="718.0" cy="485" rx="105" ry="64" fill="#fff3e8" stroke="#ce7954" stroke-width="8"/>
+<circle cx="718.0" cy="485" r="27" fill="#d85f4a"/>
+<path d="M 645.0 485 Q 718.0 437 791.0 485" fill="none" stroke="#147d80" stroke-width="9"/>
+<text x="544" y="635" font-family="Arial" font-size="24" fill="#263e50">Accumulated DNA damage can</text>
+<text x="544" y="671" font-family="Arial" font-size="24" fill="#263e50">allow abnormal growth, often on</text>
+<text x="544" y="707" font-family="Arial" font-size="24" fill="#263e50">sun-exposed skin.</text>
+<rect x="950" y="220" width="416" height="710" rx="24" fill="#fff" stroke="#d9e2eb" stroke-width="3"/><rect x="950" y="220" width="416" height="115" rx="24" fill="#e1f1f0"/><circle cx="1004" cy="277" r="29" fill="#147d80"/><text x="1004" y="288" text-anchor="middle" font-family="Arial" font-size="30" font-weight="700" fill="#fff">3</text>
+<text x="1050" y="288" font-family="Arial" font-size="24" font-weight="700" fill="#15334b">GROWTH</text>
+<ellipse cx="1158.0" cy="485" rx="105" ry="64" fill="#fff3e8" stroke="#ce7954" stroke-width="8"/>
+<circle cx="1158.0" cy="485" r="27" fill="#d85f4a"/>
+<path d="M 1085.0 485 Q 1158.0 437 1231.0 485" fill="none" stroke="#147d80" stroke-width="9"/>
+<text x="984" y="635" font-family="Arial" font-size="24" fill="#263e50">A lesion may enlarge or invade</text>
+<text x="984" y="671" font-family="Arial" font-size="24" fill="#263e50">deeper tissue; appearance alone</text>
+<text x="984" y="707" font-family="Arial" font-size="24" fill="#263e50">cannot confirm cancer.</text>
+<text x="72" y="1008" font-family="Arial" font-size="20" fill="#667987">Schematic educational illustration · Individual presentations and clinical decisions vary</text></svg>

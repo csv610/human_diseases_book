@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1080" viewBox="0 0 1440 1080"><rect width="1440" height="1080" fill="#f5f7fb"/><rect width="1440" height="18" fill="#147d80"/>
+<text x="72" y="112" font-family="Arial" font-size="55" font-weight="700" fill="#15334b">Sideroblastic anemia</text>
+<text x="74" y="164" font-family="Arial" font-size="25" fill="#526777">Iron accumulates in developing red cells when heme production is disrupted.</text>
+<rect x="70" y="220" width="416" height="710" rx="24" fill="#fff" stroke="#d9e2eb" stroke-width="3"/><rect x="70" y="220" width="416" height="115" rx="24" fill="#e1f1f0"/><circle cx="124" cy="277" r="29" fill="#147d80"/><text x="124" y="288" text-anchor="middle" font-family="Arial" font-size="30" font-weight="700" fill="#fff">1</text>
+<text x="170" y="288" font-family="Arial" font-size="24" font-weight="700" fill="#15334b">HEMOGLOBIN</text>
+<circle cx="278.0" cy="485" r="74" fill="#eef0fb" stroke="#d85f4a" stroke-width="8"/>
+<path d="M 236.0 485 L 268.0 520 L 326.0 447" fill="none" stroke="#147d80" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="104" y="635" font-family="Arial" font-size="24" fill="#263e50">Developing red cells need heme,</text>
+<text x="104" y="671" font-family="Arial" font-size="24" fill="#263e50">which contains iron, to make</text>
+<text x="104" y="707" font-family="Arial" font-size="24" fill="#263e50">hemoglobin.</text>
+<rect x="510" y="220" width="416" height="710" rx="24" fill="#fff" stroke="#d9e2eb" stroke-width="3"/><rect x="510" y="220" width="416" height="115" rx="24" fill="#e1f1f0"/><circle cx="564" cy="277" r="29" fill="#147d80"/><text x="564" y="288" text-anchor="middle" font-family="Arial" font-size="30" font-weight="700" fill="#fff">2</text>
+<text x="610" y="288" font-family="Arial" font-size="24" font-weight="700" fill="#15334b">IRON TRAPPING</text>
+<circle cx="718.0" cy="485" r="74" fill="#eef0fb" stroke="#147d80" stroke-width="8"/>
+<path d="M 676.0 485 L 708.0 520 L 766.0 447" fill="none" stroke="#147d80" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="544" y="635" font-family="Arial" font-size="24" fill="#263e50">When heme synthesis is</text>
+<text x="544" y="671" font-family="Arial" font-size="24" fill="#263e50">impaired, iron may collect</text>
+<text x="544" y="707" font-family="Arial" font-size="24" fill="#263e50">around the red-cell nucleus in</text>
+<text x="544" y="743" font-family="Arial" font-size="24" fill="#263e50">marrow precursors.</text>
+<rect x="950" y="220" width="416" height="710" rx="24" fill="#fff" stroke="#d9e2eb" stroke-width="3"/><rect x="950" y="220" width="416" height="115" rx="24" fill="#e1f1f0"/><circle cx="1004" cy="277" r="29" fill="#147d80"/><text x="1004" y="288" text-anchor="middle" font-family="Arial" font-size="30" font-weight="700" fill="#fff">3</text>
+<text x="1050" y="288" font-family="Arial" font-size="24" font-weight="700" fill="#15334b">ANEMIA</text>
+<circle cx="1158.0" cy="485" r="74" fill="#eef0fb" stroke="#6d72b8" stroke-width="8"/>
+<path d="M 1116.0 485 L 1148.0 520 L 1206.0 447" fill="none" stroke="#147d80" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="984" y="635" font-family="Arial" font-size="24" fill="#263e50">Several inherited and acquired</text>
+<text x="984" y="671" font-family="Arial" font-size="24" fill="#263e50">causes exist; evaluation</text>
+<text x="984" y="707" font-family="Arial" font-size="24" fill="#263e50">identifies the type and cause.</text>
+<text x="72" y="1008" font-family="Arial" font-size="20" fill="#667987">Schematic educational illustration · Individual presentations and clinical decisions vary</text></svg>

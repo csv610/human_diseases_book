@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1080" viewBox="0 0 1440 1080">
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#b84b55"/></marker></defs>
+<rect width="1440" height="1080" fill="#f5f8fc"/><rect width="1440" height="112" fill="#163a5f"/>
+<text x="64" y="74" fill="#fff" font-family="Arial,sans-serif" font-size="43" font-weight="700">Inclusion body myositis</text>
+<text x="64" y="154" fill="#475569" font-family="Arial,sans-serif" font-size="25">Typical weakness pattern (varies by person)</text>
+
+<rect x="90" y="190" width="600" height="610" rx="28" fill="#f7fbff" stroke="#d6e0eb" stroke-width="3"/>
+<circle cx="390" cy="275" r="58" fill="#edc6b4" stroke="#855f5a" stroke-width="5"/>
+<path d="M335 335 L445 335 L478 535 L430 565 L430 748 L380 748 L365 575 L348 748 L298 748 L305 560 L260 530 Z" fill="#e4a68f" stroke="#855f5a" stroke-width="6"/>
+<path d="M260 390 L205 535 L227 552 L308 456 M445 390 L510 530 L490 550 L425 456" fill="none" stroke="#e4a68f" stroke-width="38" stroke-linecap="round"/>
+<path d="M260 390 L205 535 M445 390 L510 530" fill="none" stroke="#bb3949" stroke-width="24" stroke-linecap="round"/>
+<path d="M315 610 L310 744 M420 610 L424 744" fill="none" stroke="#bb3949" stroke-width="28" stroke-linecap="round"/>
+<text x="140" y="555" font-size="22" fill="#7d2537" font-weight="700">Finger flexors</text><text x="470" y="705" font-size="22" fill="#7d2537" font-weight="700">Knee extensors</text>
+<rect x="770" y="250" width="550" height="140" rx="20" fill="#fff3f2" stroke="#ecc0bf" stroke-width="3"/><text x="810" y="305" font-size="29" fill="#76313b" font-weight="700">Grip and hand function</text><text x="810" y="350" font-size="24" fill="#334155">Difficulty gripping or opening containers</text>
+<rect x="770" y="440" width="550" height="140" rx="20" fill="#eef7fb" stroke="#b9d6e4" stroke-width="3"/><text x="810" y="495" font-size="29" fill="#244e67" font-weight="700">Rising and climbing</text><text x="810" y="540" font-size="24" fill="#334155">Weak knees can affect stairs and chair rise</text>
+<rect x="770" y="630" width="550" height="140" rx="20" fill="#f5f3ff" stroke="#d5cdf5" stroke-width="3"/><text x="810" y="685" font-size="29" fill="#51438d" font-weight="700">Pattern can be asymmetric</text><text x="810" y="730" font-size="24" fill="#334155">Swallowing difficulty may also occur</text>
+
+<rect x="60" y="930" width="1320" height="92" rx="18" fill="#fff6df" stroke="#e8cc80" stroke-width="2"/>
+<text x="92" y="970" fill="#674c11" font-family="Arial,sans-serif" font-size="22" font-weight="700">Red highlights mark commonly affected finger flexors and knee extensors; the pattern varies and may be asymmetric.</text>
+</svg>

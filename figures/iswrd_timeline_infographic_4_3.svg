@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1080" viewBox="0 0 1440 1080">
+<rect width="1440" height="1080" fill="#f5f8fc"/><rect width="1440" height="112" fill="#163a5f"/>
+<text x="64" y="74" fill="#fff" font-family="Arial,sans-serif" font-size="43" font-weight="700">Irregular sleep-wake rhythm disorder</text>
+<text x="64" y="154" fill="#475569" font-family="Arial,sans-serif" font-size="25">Sleep occurs in multiple bouts without a consolidated major sleep period</text><defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#b84b55"/></marker></defs>
+<text x="90" y="255" font-size="28" fill="#244e67" font-weight="700">Consolidated nighttime sleep</text><text x="90" y="490" font-size="28" fill="#76313b" font-weight="700">Irregular sleep-wake pattern</text>
+<text x="90" y="320" font-size="22" fill="#475569">Awake</text><text x="90" y="382" font-size="22" fill="#475569">Sleep</text>
+<rect x="260" y="295" width="1050" height="45" rx="20" fill="#e8eef4"/><rect x="260" y="355" width="1050" height="55" rx="20" fill="#e8eef4"/><rect x="760" y="355" width="420" height="55" rx="20" fill="#536f9c"/>
+<rect x="260" y="545" width="1050" height="45" rx="20" fill="#e8eef4"/><rect x="260" y="605" width="1050" height="55" rx="20" fill="#e8eef4"/>
+<rect x="345" y="605" width="110" height="55" rx="18" fill="#536f9c"/><rect x="575" y="605" width="150" height="55" rx="18" fill="#536f9c"/><rect x="870" y="605" width="105" height="55" rx="18" fill="#536f9c"/><rect x="1100" y="605" width="145" height="55" rx="18" fill="#536f9c"/>
+<path d="M260 705 H1310" stroke="#64748b" stroke-width="3"/><text x="250" y="750" font-size="22" fill="#475569">12 am</text><text x="500" y="750" font-size="22" fill="#475569">6 am</text><text x="755" y="750" font-size="22" fill="#475569">12 pm</text><text x="1010" y="750" font-size="22" fill="#475569">6 pm</text><text x="1270" y="750" font-size="22" fill="#475569">12 am</text>
+
+<rect x="60" y="930" width="1320" height="92" rx="18" fill="#fff6df" stroke="#e8cc80" stroke-width="2"/>
+<text x="92" y="970" fill="#674c11" font-family="Arial,sans-serif" font-size="22" font-weight="700">A schematic pattern only; irregular sleep-wake rhythm disorder is not defined simply by taking several naps.</text></svg>

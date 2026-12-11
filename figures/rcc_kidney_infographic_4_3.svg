@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1080" viewBox="0 0 1440 1080">
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#b84b55"/></marker></defs>
+<rect width="1440" height="1080" fill="#f5f8fc"/><rect width="1440" height="112" fill="#163a5f"/>
+<text x="64" y="74" fill="#fff" font-family="Arial,sans-serif" font-size="43" font-weight="700">Renal cell carcinoma</text>
+<text x="64" y="154" fill="#475569" font-family="Arial,sans-serif" font-size="25">Most adult kidney cancers arise from the renal cortex</text>
+
+<path d="M430 230 C280 200 190 325 205 495 C220 650 330 760 480 700 C565 665 595 560 560 475 C595 385 545 270 430 230 Z" fill="#c97978" stroke="#7e3c4a" stroke-width="7"/>
+<path d="M425 290 C330 270 265 365 275 490 C285 605 350 680 450 640 C505 615 525 550 500 475 C535 400 500 310 425 290 Z" fill="#f1c1a9" stroke="#a65c58" stroke-width="5"/>
+<path d="M420 365 C390 420 390 530 430 585 M430 585 C470 555 470 455 435 425" fill="none" stroke="#7a9cb0" stroke-width="18"/>
+<circle cx="500" cy="365" r="68" fill="#b84b55" stroke="#7d2537" stroke-width="6"/>
+<text x="90" y="350" font-size="23" fill="#334155" font-weight="700">Renal cortex</text><path d="M240 355 L300 380" stroke="#334155" stroke-width="3"/>
+<text x="555" y="335" font-size="23" fill="#76313b" font-weight="700">Cortical mass</text><path d="M545 340 L520 355" stroke="#76313b" stroke-width="3"/>
+<text x="435" y="605" font-size="21" fill="#315e78" font-weight="700">Renal pelvis</text>
+<rect x="760" y="270" width="540" height="180" rx="22" fill="#eef7fb" stroke="#b9d6e4" stroke-width="3"/><text x="805" y="325" font-size="29" fill="#244e67" font-weight="700">Renal cell carcinoma</text><text x="805" y="375" font-size="23" fill="#334155">Arises from kidney tubular cells,</text><text x="805" y="410" font-size="23" fill="#334155">usually in the renal cortex</text>
+<rect x="760" y="520" width="540" height="150" rx="22" fill="#fff6df" stroke="#e8cc80" stroke-width="3"/><text x="805" y="575" font-size="27" fill="#674c11" font-weight="700">A mass does not identify subtype</text><text x="805" y="620" font-size="22" fill="#334155">Imaging and pathology guide evaluation</text>
+
+<rect x="60" y="930" width="1320" height="92" rx="18" fill="#fff6df" stroke="#e8cc80" stroke-width="2"/>
+<text x="92" y="970" fill="#674c11" font-family="Arial,sans-serif" font-size="22" font-weight="700">Shows the kidney cortex and collecting system, with an example cortical renal cell carcinoma mass.</text>
+</svg>

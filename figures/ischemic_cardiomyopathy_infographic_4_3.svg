@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1080" viewBox="0 0 1440 1080">
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#b84b55"/></marker></defs>
+<rect width="1440" height="1080" fill="#f5f8fc"/><rect width="1440" height="112" fill="#163a5f"/>
+<text x="64" y="74" fill="#fff" font-family="Arial,sans-serif" font-size="43" font-weight="700">Ischemic cardiomyopathy</text>
+<text x="64" y="154" fill="#475569" font-family="Arial,sans-serif" font-size="25">Coronary disease can scar and weaken the left ventricle</text>
+
+<rect x="70" y="210" width="410" height="520" rx="28" fill="#fff" stroke="#d6e0eb" stroke-width="3"/><rect x="515" y="210" width="410" height="520" rx="28" fill="#fff" stroke="#d6e0eb" stroke-width="3"/><rect x="960" y="210" width="410" height="520" rx="28" fill="#fff" stroke="#d6e0eb" stroke-width="3"/>
+<text x="110" y="270" font-size="27" fill="#244e67" font-weight="700">1. Reduced blood supply</text><path d="M170 470 C220 390 355 390 420 470 C355 550 220 550 170 470 Z" fill="#f1a59b" stroke="#9f5961" stroke-width="5"/><path d="M200 465 C270 445 330 445 395 465" stroke="#b84b55" stroke-width="16" fill="none"/><path d="M305 455 L345 455" stroke="#f4ce5e" stroke-width="22"/><text x="115" y="640" font-size="22" fill="#334155">Coronary artery disease</text>
+<text x="550" y="270" font-size="27" fill="#76313b" font-weight="700">2. Myocardial injury</text><path d="M615 470 C665 390 800 390 865 470 C800 550 665 550 615 470 Z" fill="#e99089" stroke="#9f5961" stroke-width="5"/><path d="M748 413 L790 430 L780 460 L810 475 L790 505 L755 492 L735 520 L710 490 L725 462 L700 445 Z" fill="#716b79"/><text x="590" y="640" font-size="22" fill="#334155">Infarction can leave scar</text>
+<text x="995" y="270" font-size="27" fill="#51438d" font-weight="700">3. Remodeling</text><path d="M1070 470 C1095 390 1230 390 1300 470 C1230 550 1095 550 1070 470 Z" fill="#d98983" stroke="#9f5961" stroke-width="5"/><path d="M1135 440 C1180 420 1245 435 1265 475 C1245 515 1180 530 1135 510 Z" fill="#fff" stroke="#9f5961" stroke-width="4"/><text x="1020" y="640" font-size="22" fill="#334155">Pump function may decline</text>
+
+<rect x="60" y="930" width="1320" height="92" rx="18" fill="#fff6df" stroke="#e8cc80" stroke-width="2"/>
+<text x="92" y="970" fill="#674c11" font-family="Arial,sans-serif" font-size="22" font-weight="700">Shows one common pathway from coronary disease to myocardial scar and variable left-ventricular dysfunction.</text>
+</svg>

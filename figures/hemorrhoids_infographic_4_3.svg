@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1080" viewBox="0 0 1440 1080">
+<rect width="1440" height="1080" fill="#f5f8fc"/>
+<rect x="0" y="0" width="1440" height="112" fill="#163a5f"/>
+<text x="64" y="74" fill="#ffffff" font-family="Arial,sans-serif" font-size="44" font-weight="700">Hemorrhoids: internal and external locations</text>
+<rect x="52" y="144" width="1336" height="814" rx="28" fill="#ffffff" stroke="#d6e0eb" stroke-width="3"/>
+<text x="86" y="202" fill="#163a5f" font-family="Arial,sans-serif" font-size="27" font-weight="700">Simplified side cutaway of the lower rectum and anal canal</text>
+<path d="M445 250 C350 300 342 390 355 480 L370 728 C374 818 437 868 514 868 C592 868 654 818 658 728 L673 480 C686 390 678 300 583 250 Z" fill="#f7d9d5" stroke="#b65c63" stroke-width="8"/>
+<path d="M486 266 C462 360 469 462 474 536 L480 786 C482 820 496 837 514 837 C532 837 546 820 548 786 L554 536 C559 462 566 360 542 266 Z" fill="#fffdfb" stroke="#d59a96" stroke-width="5"/>
+<text x="495" y="322" fill="#64748b" font-family="Arial,sans-serif" font-size="22" font-weight="700" transform="rotate(90 495,322)">RECTUM</text>
+<text x="496" y="664" fill="#64748b" font-family="Arial,sans-serif" font-size="21" font-weight="700" transform="rotate(90 496,664)">ANAL CANAL</text>
+<ellipse cx="514" cy="542" rx="54" ry="35" fill="#b84b55" stroke="#7d2537" stroke-width="5"/>
+<ellipse cx="514" cy="542" rx="27" ry="16" fill="#f4a6a1" opacity=".8"/>
+<path d="M381 620 H648" stroke="#d08c2d" stroke-width="5" stroke-dasharray="12 10"/>
+<text x="84" y="628" fill="#8c5a11" font-family="Arial,sans-serif" font-size="22" font-weight="700">Dentate line</text>
+<path d="M220 620 H375" stroke="#8c5a11" stroke-width="3"/>
+<ellipse cx="514" cy="730" rx="48" ry="31" fill="#4f85a6" stroke="#24516e" stroke-width="5"/>
+<path d="M470 868 C490 881 538 881 558 868" fill="none" stroke="#923f51" stroke-width="8"/>
+<text x="477" y="922" fill="#64748b" font-family="Arial,sans-serif" font-size="20">Anal opening</text>
+<path d="M560 526 C650 486 700 424 770 424" fill="none" stroke="#7d2537" stroke-width="4"/><circle cx="560" cy="526" r="7" fill="#7d2537"/>
+<rect x="780" y="365" width="550" height="130" rx="18" fill="#fff3f2" stroke="#ecc0bf" stroke-width="3"/>
+<circle cx="822" cy="411" r="15" fill="#b84b55"/>
+<text x="856" y="418" fill="#76313b" font-family="Arial,sans-serif" font-size="27" font-weight="700">Internal hemorrhoidal tissue</text>
+<text x="816" y="462" fill="#334155" font-family="Arial,sans-serif" font-size="23">Within the lower rectum / upper anal canal,</text><text x="816" y="490" fill="#334155" font-family="Arial,sans-serif" font-size="23">above the dentate line.</text>
+<path d="M562 730 C650 747 700 773 770 773" fill="none" stroke="#24516e" stroke-width="4"/><circle cx="562" cy="730" r="7" fill="#24516e"/>
+<rect x="780" y="710" width="550" height="130" rx="18" fill="#eef7fb" stroke="#b9d6e4" stroke-width="3"/>
+<circle cx="822" cy="756" r="15" fill="#4f85a6"/>
+<text x="856" y="763" fill="#244e67" font-family="Arial,sans-serif" font-size="27" font-weight="700">External hemorrhoidal tissue</text>
+<text x="816" y="807" fill="#334155" font-family="Arial,sans-serif" font-size="23">Under the skin around the anal opening,</text><text x="816" y="835" fill="#334155" font-family="Arial,sans-serif" font-size="23">below the dentate line.</text>
+<rect x="72" y="978" width="1296" height="70" rx="15" fill="#fff6df" stroke="#e8cc80" stroke-width="2"/>
+<text x="102" y="1022" fill="#674c11" font-family="Arial,sans-serif" font-size="24" font-weight="700">Rectal bleeding needs assessment; do not automatically attribute it to hemorrhoids.</text>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1080" viewBox="0 0 1440 1080"><defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#b84b55"/></marker></defs><rect width="1440" height="1080" fill="#f5f8fc"/><rect width="1440" height="112" fill="#163a5f"/><text x="64" y="74" fill="#fff" font-family="Arial,sans-serif" font-size="43" font-weight="700">Lambert-Eaton syndrome</text><text x="64" y="154" fill="#475569" font-family="Arial,sans-serif" font-size="25">Antibodies reduce acetylcholine release at the presynaptic nerve terminal</text>
+<rect x="110" y="245" width="1220" height="550" rx="30" fill="#ffffff" stroke="#d6e0eb" stroke-width="3"/>
+<path d="M220 360 C420 270 960 270 1200 360 L1200 500 C950 430 450 430 220 500 Z" fill="#e5c5cf" stroke="#9a6474" stroke-width="5"/>
+<path d="M220 590 C430 520 930 520 1200 590 L1200 710 C930 660 430 660 220 710 Z" fill="#d9eaf2" stroke="#648da1" stroke-width="5"/>
+<path d="M260 495 C500 465 900 465 1160 495" stroke="#ffffff" stroke-width="10" stroke-dasharray="15 12"/>
+<g fill="#b84b55"><circle cx="420" cy="415" r="18"/><circle cx="560" cy="405" r="18"/><circle cx="700" cy="400" r="18"/><circle cx="840" cy="405" r="18"/><circle cx="980" cy="415" r="18"/></g>
+<g fill="#f0bd58"><circle cx="475" cy="550" r="13"/><circle cx="620" cy="565" r="13"/><circle cx="770" cy="548" r="13"/><circle cx="915" cy="565" r="13"/></g>
+<path d="M470 460 V520 M615 450 V520 M760 445 V520 M905 455 V520" stroke="#6e5c87" stroke-width="5" stroke-dasharray="10 10"/>
+<text x="260" y="320" font-size="26" fill="#76313b" font-weight="700">Motor nerve terminal</text><text x="790" y="760" font-size="26" fill="#315e78" font-weight="700">Muscle membrane</text>
+<rect x="335" y="545" width="130" height="60" rx="16" fill="#fff3f2" stroke="#b84b55" stroke-width="3"/><text x="350" y="585" font-size="19" fill="#76313b" font-weight="700">Ca channels</text>
+<text x="470" y="520" font-size="22" fill="#51438d">Less calcium entry → less acetylcholine released</text>
+<rect x="60" y="930" width="1320" height="92" rx="18" fill="#fff6df" stroke="#e8cc80" stroke-width="2"/><text x="92" y="970" fill="#674c11" font-family="Arial,sans-serif" font-size="22" font-weight="700">LEMS is a presynaptic disorder; cancer association varies and is not shown as inevitable.</text></svg>

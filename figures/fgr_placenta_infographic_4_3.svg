@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1080" viewBox="0 0 1440 1080">
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#b84b55"/></marker></defs>
+<rect width="1440" height="1080" fill="#f5f8fc"/><rect width="1440" height="112" fill="#163a5f"/>
+<text x="64" y="74" fill="#fff" font-family="Arial,sans-serif" font-size="43" font-weight="700">Fetal growth restriction</text>
+<text x="64" y="154" fill="#475569" font-family="Arial,sans-serif" font-size="25">Placental exchange and fetal growth are related but not identical to size</text>
+
+<rect x="85" y="230" width="430" height="470" rx="32" fill="#fff5f3" stroke="#d9a59b" stroke-width="5"/>
+<rect x="560" y="230" width="350" height="470" rx="32" fill="#f9edf3" stroke="#c88aa6" stroke-width="5"/>
+<path d="M278 285 C230 330 240 400 280 430 C330 395 335 335 278 285 Z" fill="#d67579" stroke="#94424d" stroke-width="5"/>
+<path d="M170 480 C260 420 360 430 450 500 M170 540 C260 485 360 500 450 560" fill="none" stroke="#4f85a6" stroke-width="14"/>
+<path d="M170 480 C260 420 360 430 450 500 M170 540 C260 485 360 500 450 560" fill="none" stroke="#eef7fb" stroke-width="5"/>
+<text x="165" y="635" font-size="25" fill="#334155" font-weight="700">Maternal side</text>
+<path d="M620 455 C700 370 820 410 830 510 C838 600 740 645 675 590 C630 555 642 505 700 492 C748 480 777 520 757 552" fill="#efc5ae" stroke="#9a6a64" stroke-width="5"/>
+<circle cx="700" cy="445" r="38" fill="#efc5ae" stroke="#9a6a64" stroke-width="5"/>
+<text x="630" y="655" font-size="25" fill="#334155" font-weight="700">Fetal side</text>
+<path d="M455 470 H535" stroke="#b84b55" stroke-width="8" marker-end="url(#arrow)"/><path d="M455 545 H535" stroke="#4f85a6" stroke-width="8" marker-end="url(#arrow)"/>
+<text x="930" y="330" font-size="28" fill="#76313b" font-weight="700">Placental function</text><text x="930" y="385" font-size="23" fill="#334155">Impaired exchange can limit</text><text x="930" y="420" font-size="23" fill="#334155">oxygen and nutrient delivery</text>
+<rect x="930" y="490" width="370" height="180" rx="20" fill="#eef7fb" stroke="#b9d6e4" stroke-width="3"/><text x="965" y="545" font-size="26" fill="#244e67" font-weight="700">Growth assessment</text><text x="965" y="593" font-size="22" fill="#334155">Uses growth trajectory and</text><text x="965" y="628" font-size="22" fill="#334155">clinical testing, not size alone</text>
+
+<rect x="60" y="930" width="1320" height="92" rx="18" fill="#fff6df" stroke="#e8cc80" stroke-width="2"/>
+<text x="92" y="970" fill="#674c11" font-family="Arial,sans-serif" font-size="22" font-weight="700">Placental exchange is one factor in fetal growth; fetal growth restriction is not defined by small size alone across all guidelines.</text>
+</svg>

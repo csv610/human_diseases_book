@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1080" viewBox="0 0 1440 1080"><rect width="1440" height="1080" fill="#f5f7fb"/><rect width="1440" height="18" fill="#147d80"/>
+<text x="72" y="112" font-family="Arial" font-size="55" font-weight="700" fill="#15334b">Zenker diverticulum</text>
+<text x="74" y="164" font-family="Arial" font-size="25" fill="#526777">A pouch forms at the upper esophagus and can trap food.</text>
+<rect x="70" y="220" width="416" height="710" rx="24" fill="#fff" stroke="#d9e2eb" stroke-width="3"/><rect x="70" y="220" width="416" height="115" rx="24" fill="#e1f1f0"/><circle cx="124" cy="277" r="29" fill="#147d80"/><text x="124" y="288" text-anchor="middle" font-family="Arial" font-size="30" font-weight="700" fill="#fff">1</text>
+<text x="170" y="288" font-family="Arial" font-size="24" font-weight="700" fill="#15334b">PHARYNX</text>
+<path d="M 200.0 432 Q 278.0 480 356.0 432 M 200.0 538 Q 278.0 490 356.0 538" fill="none" stroke="#147d80" stroke-width="15" stroke-linecap="round"/>
+<circle cx="278.0" cy="485" r="23" fill="#d85f4a"/>
+<text x="104" y="635" font-family="Arial" font-size="24" fill="#263e50">The throat channels food toward</text>
+<text x="104" y="671" font-family="Arial" font-size="24" fill="#263e50">the esophagus.</text>
+<rect x="510" y="220" width="416" height="710" rx="24" fill="#fff" stroke="#d9e2eb" stroke-width="3"/><rect x="510" y="220" width="416" height="115" rx="24" fill="#e1f1f0"/><circle cx="564" cy="277" r="29" fill="#147d80"/><text x="564" y="288" text-anchor="middle" font-family="Arial" font-size="30" font-weight="700" fill="#fff">2</text>
+<text x="610" y="288" font-family="Arial" font-size="24" font-weight="700" fill="#15334b">POUCH</text>
+<path d="M 640.0 432 Q 718.0 480 796.0 432 M 640.0 538 Q 718.0 490 796.0 538" fill="none" stroke="#147d80" stroke-width="15" stroke-linecap="round"/>
+<circle cx="718.0" cy="485" r="23" fill="#d85f4a"/>
+<text x="544" y="635" font-family="Arial" font-size="24" fill="#263e50">A weak area near the upper</text>
+<text x="544" y="671" font-family="Arial" font-size="24" fill="#263e50">esophageal sphincter can bulge</text>
+<text x="544" y="707" font-family="Arial" font-size="24" fill="#263e50">outward during swallowing.</text>
+<rect x="950" y="220" width="416" height="710" rx="24" fill="#fff" stroke="#d9e2eb" stroke-width="3"/><rect x="950" y="220" width="416" height="115" rx="24" fill="#e1f1f0"/><circle cx="1004" cy="277" r="29" fill="#147d80"/><text x="1004" y="288" text-anchor="middle" font-family="Arial" font-size="30" font-weight="700" fill="#fff">3</text>
+<text x="1050" y="288" font-family="Arial" font-size="24" font-weight="700" fill="#15334b">FOOD RETENTION</text>
+<path d="M 1080.0 432 Q 1158.0 480 1236.0 432 M 1080.0 538 Q 1158.0 490 1236.0 538" fill="none" stroke="#147d80" stroke-width="15" stroke-linecap="round"/>
+<circle cx="1158.0" cy="485" r="23" fill="#d85f4a"/>
+<text x="984" y="635" font-family="Arial" font-size="24" fill="#263e50">Food may collect in the pouch,</text>
+<text x="984" y="671" font-family="Arial" font-size="24" fill="#263e50">causing regurgitation, cough,</text>
+<text x="984" y="707" font-family="Arial" font-size="24" fill="#263e50">or swallowing difficulty.</text>
+<text x="72" y="1008" font-family="Arial" font-size="20" fill="#667987">Schematic educational illustration · Individual presentations and clinical decisions vary</text></svg>

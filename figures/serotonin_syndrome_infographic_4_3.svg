@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1080" viewBox="0 0 1440 1080">
+<rect width="1440" height="1080" fill="#f5f7fb"/>
+<rect x="0" y="0" width="1440" height="18" fill="#147d80"/>
+<text x="72" y="112" font-family="Arial,sans-serif" font-size="55" font-weight="700" fill="#15334b">Serotonin syndrome</text>
+<text x="74" y="164" font-family="Arial,sans-serif" font-size="25" fill="#526777">Excess serotonin activity can affect mental state, autonomic function, and muscles.</text>
+<rect x="70" y="220" width="417" height="710" rx="24" fill="#ffffff" stroke="#d9e2eb" stroke-width="3"/>
+<rect x="70" y="220" width="417" height="115" rx="24" fill="#e1f1f0"/>
+<circle cx="124" cy="277" r="29" fill="#147d80"/>
+<text x="124" y="288" text-anchor="middle" font-family="Arial,sans-serif" font-size="30" font-weight="700" fill="#ffffff">1</text>
+<text x="170" y="288" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#15334b">SEROTONIN ACTIVITY</text>
+<circle cx="278.5" cy="480" r="76" fill="#eef0fb" stroke="#6d72b8" stroke-width="8"/>
+<path d="M 240.5 480 L 270.5 514 L 326.5 444" fill="none" stroke="#147d80" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="104" y="630" font-family="Arial,sans-serif" font-size="24" fill="#263e50">A medication interaction, dose</text>
+<text x="104" y="666" font-family="Arial,sans-serif" font-size="24" fill="#263e50">change, or overdose can raise</text>
+<text x="104" y="702" font-family="Arial,sans-serif" font-size="24" fill="#263e50">serotonergic activity.</text>
+<rect x="511" y="220" width="417" height="710" rx="24" fill="#ffffff" stroke="#d9e2eb" stroke-width="3"/>
+<rect x="511" y="220" width="417" height="115" rx="24" fill="#e1f1f0"/>
+<circle cx="565" cy="277" r="29" fill="#147d80"/>
+<text x="565" y="288" text-anchor="middle" font-family="Arial,sans-serif" font-size="30" font-weight="700" fill="#ffffff">2</text>
+<text x="611" y="288" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#15334b">THREE DOMAINS</text>
+<circle cx="719.5" cy="480" r="76" fill="#eef0fb" stroke="#6d72b8" stroke-width="8"/>
+<path d="M 681.5 480 L 711.5 514 L 767.5 444" fill="none" stroke="#147d80" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="545" y="630" font-family="Arial,sans-serif" font-size="24" fill="#263e50">Agitation or confusion,</text>
+<text x="545" y="666" font-family="Arial,sans-serif" font-size="24" fill="#263e50">sweating or fever, and tremor</text>
+<text x="545" y="702" font-family="Arial,sans-serif" font-size="24" fill="#263e50">or clonus can occur in</text>
+<text x="545" y="738" font-family="Arial,sans-serif" font-size="24" fill="#263e50">combinations.</text>
+<rect x="952" y="220" width="417" height="710" rx="24" fill="#ffffff" stroke="#d9e2eb" stroke-width="3"/>
+<rect x="952" y="220" width="417" height="115" rx="24" fill="#e1f1f0"/>
+<circle cx="1006" cy="277" r="29" fill="#147d80"/>
+<text x="1006" y="288" text-anchor="middle" font-family="Arial,sans-serif" font-size="30" font-weight="700" fill="#ffffff">3</text>
+<text x="1052" y="288" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#15334b">URGENT ASSESSMENT</text>
+<circle cx="1160.5" cy="480" r="76" fill="#eef0fb" stroke="#6d72b8" stroke-width="8"/>
+<path d="M 1122.5 480 L 1152.5 514 L 1208.5 444" fill="none" stroke="#147d80" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="986" y="630" font-family="Arial,sans-serif" font-size="24" fill="#263e50">Severity ranges widely. New</text>
+<text x="986" y="666" font-family="Arial,sans-serif" font-size="24" fill="#263e50">symptoms after a medication</text>
+<text x="986" y="702" font-family="Arial,sans-serif" font-size="24" fill="#263e50">change or overdose need urgent</text>
+<text x="986" y="738" font-family="Arial,sans-serif" font-size="24" fill="#263e50">medical assessment.</text>
+<text x="72" y="1008" font-family="Arial,sans-serif" font-size="20" fill="#667987">Schematic educational illustration · Individual presentations and clinical decisions vary</text>
+</svg>
