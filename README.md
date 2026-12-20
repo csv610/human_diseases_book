@@ -7,8 +7,7 @@
 [![License](https://img.shields.io/badge/License-Copyright%202026-red.svg)](#-author--copyright)
 
 **Author:** Chaman Singh Verma  
-**Repository:** [github.com/csv610/human_diseases_book](https://github.com/csv610/human_diseases_book)  
-**PDF snapshot:** [human_diseases.pdf](human_diseases.pdf) *(3,547 pages, approximately 72 MB)*
+**Repository:** [github.com/csv610/human_diseases_book](https://github.com/csv610/human_diseases_book)
 
 ---
 
@@ -53,7 +52,6 @@ human_diseases_book/
 │   └── appendix_references.tex
 ├── frontpage.png          # High-Resolution Book Cover Artwork
 ├── human_diseases.tex     # Master LaTeX Source & Configuration File
-├── human_diseases.pdf     # Checked-in compiled PDF snapshot
 ├── .gitignore             # Git Ignore Configuration for LaTeX Build Files
 └── README.md              # Project Documentation
 ```
